@@ -6,7 +6,7 @@ One repository for three modules, each a git submodule. For each module, this pa
 |---|---|---|---|
 | [RoboSimStudio](#robosimstudio) | [`robosimstudio/`](https://github.com/robosimstudio/robosimstudio) | A video and a prompt | A physics simulation of the task |
 | [Graph-as-Policy](#graph-as-policy) | [`graph-as-policy/`](https://github.com/graph-robots/graph-as-policy) | A prompt | A robot policy, as a graph of skills |
-| [Agentic Data Curation](#agentic-data-curation) | [`agentic-data-curation/`](https://github.com/ehehee/agentic-data-curation) | To be added | To be added |
+| [Agentic Data Curation](#agentic-data-curation) | [`agentic-data-curation/`](https://github.com/XinyueZhuXY/agentic-data-curation) | A prompt and a task's initial privileged code | Curated data and a policy trained on it |
 
 ## Get the code
 
@@ -20,7 +20,7 @@ If you already cloned without the submodules:
 git submodule update --init --recursive
 ```
 
-This repository and `agentic-data-curation` are private, so you need access to both. Each module has its own setup; follow the README in its folder.
+This repository is private, so you need access to it. Each module has its own setup; follow the README in its folder.
 
 ## RoboSimStudio
 
@@ -67,11 +67,21 @@ This also needs [open-robot-skills](https://github.com/graph-robots/open-robot-s
 
 ## Agentic Data Curation
 
-The submodule is a placeholder for now.
+A coding agent improves the privileged code, the data and the training recipe until the policy succeeds.
 
-**Prompt:** to be added.
+**Prompt**, given to the coding agent:
 
-**Input video:** to be added.
+```text
+Set up github.com/XinyueZhuXY/agentic-data-curation and run Agentic Data Curation on MimicGen Coffee.
+```
+
+**Input video:** none. This module takes the prompt and the task's initial privileged code, which comes with the repository.
+
+**Output**, for reference: the *MimicGen Coffee* policy before (left) and after (right) Agentic Data Curation. Click it for the [full clip](media/agentic_data_curation_output_coffee.mp4) (12 s).
+
+[![MimicGen Coffee policy before and after Agentic Data Curation](media/agentic_data_curation_output_coffee.gif)](media/agentic_data_curation_output_coffee.mp4)
+
+To evaluate a released policy without running an agent, run `bash try.sh` in the module's folder.
 
 ## Update the modules
 
