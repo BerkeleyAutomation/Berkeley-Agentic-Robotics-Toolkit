@@ -12,7 +12,7 @@ Set up https://github.com/ehehee/agentic-robotics-toolkit.
 I want to 🌟
 - Real-to-sim: create a simulation of the task in the video at [Your Video Path].
 
-- Code generation: write a robot policy for "Pack all the grocery items into the basket" and run it in simulation.
+- Code generation: write a robot policy for "Pack all the grocery items into the basket".
 
 - Self-improvement: run agentic self-learning on the cube_in_tray / MimicGen Coffee and report the success rate
 
@@ -74,6 +74,12 @@ The output for "Pack all the grocery items into the basket", running on a real r
 
 **agentic-self-learning**: a coding agent writes a policy graph, runs it on a RoboSimStudio task, reads structured feedback about what happened, and rewrites it.
 
+<p align="center">
+  <a href="https://graph-robots.github.io/agentic-self-learning/"><img src="media/agentic_self_learning_learning_curves.png" alt="Held-out success and stage reward over self-learning iterations on seven tasks" width="100%"></a>
+</p>
+
+Held-out success (top) and stage reward (bottom) over self-learning iterations, on four MimicGen and three VABAR tasks. Purple then red is a curriculum that starts from privileged state and switches to perception at the dotted line; blue is perception only. Figure 10 of the [paper](https://arxiv.org/abs/2611.09030).
+
 **ARISE Harness**: a coding agent writes a vision-based code program for a simulated robot task and refines it until it succeeds at a high success rate on held-out scenes.
 
 ### Data curation
@@ -89,6 +95,12 @@ On *MimicGen Coffee*, the initial policy jams the pod and cannot close the lid (
 ### Benchmarking
 
 **VABAR**: six manipulation task classes (tool sorting, tool hanging, gear meshing, syringe packing, cable insertion, cable routing), each at two levels with 30 seeded instances. It runs on RoboSimStudio, and every task ships a scripted solution and reference policy graphs.
+
+<p align="center">
+  <a href="https://berkeleyautomation.github.io/vabar-website/"><img src="media/vabar_task_classes.jpg" alt="The six VABAR task classes: tool sorting, tool hanging, gear meshing, syringe packing, cable insertion and cable routing" width="75%"></a>
+</p>
+
+The six task classes; the [project page](https://berkeleyautomation.github.io/vabar-website/) has a video of each.
 
 ## Citation
 
