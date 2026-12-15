@@ -1,11 +1,12 @@
 # Agentic Robotics Toolkit
 
-One repository for three modules, each a git submodule. For each module, this page gives the exact prompt and the input video.
+One repository for four modules, each a git submodule. To use one, open a coding agent such as Claude Code in this folder and paste its prompt below.
 
 | Module | Folder | Input | Output |
 |---|---|---|---|
 | [RoboSimStudio](#robosimstudio) | [`robosimstudio/`](https://github.com/robosimstudio/robosimstudio) | A video and a prompt | A physics simulation of the task |
 | [Graph-as-Policy](#graph-as-policy) | [`graph-as-policy/`](https://github.com/graph-robots/graph-as-policy) | A prompt | A robot policy, as a graph of skills |
+| [ARISE](#arise) | [`arise/`](https://github.com/XinyueZhuXY/ARISE) | A prompt | Initial privileged code for a simulated task, as a graph checked on held-out scenes |
 | [Agentic Data Curation](#agentic-data-curation) | [`agentic-data-curation/`](https://github.com/XinyueZhuXY/agentic-data-curation) | A prompt and a task's initial privileged code | Curated data and a policy trained on it |
 
 ## Get the code
@@ -20,7 +21,7 @@ If you already cloned without the submodules:
 git submodule update --init --recursive
 ```
 
-This repository is private, so you need access to it. Each module has its own setup; follow the README in its folder.
+This repository and `arise` are private, so you need access to both. Each module has its own setup; follow the README in its folder.
 
 ## RoboSimStudio
 
@@ -65,6 +66,18 @@ uv run gap generate "Pick all the objects and place them in the basket" \
 
 This also needs [open-robot-skills](https://github.com/graph-robots/open-robot-skills), cloned next to `graph-as-policy/`, and credentials for a model provider.
 
+## ARISE
+
+ARISE (AR Iterative Self-Improvement Harness) is the first step of Agentic Data Curation. A coding agent writes a Graph-as-Policy program for a simulated task and refines it until it succeeds on held-out scenes.
+
+**Prompt**, given to the coding agent:
+
+```text
+Set up github.com/XinyueZhuXY/ARISE and write a graph for MimicGen Coffee.
+```
+
+**Input video:** none. This module takes only the prompt.
+
 ## Agentic Data Curation
 
 A coding agent writes the initial privileged code for the task, collects demonstrations from it and trains the initial policy. It then improves the code, the data and the training recipe until the policy succeeds.
@@ -85,7 +98,7 @@ To evaluate a released policy without running an agent, run `bash try.sh` in the
 
 ## Update the modules
 
-Each submodule is pinned to one commit. To move all three to the latest `main`:
+Each submodule is pinned to one commit. To move all four to the latest `main`:
 
 ```bash
 git submodule update --remote
