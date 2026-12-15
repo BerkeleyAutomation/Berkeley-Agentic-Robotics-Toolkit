@@ -67,7 +67,7 @@ This also needs [open-robot-skills](https://github.com/graph-robots/open-robot-s
 
 ## Agentic Data Curation
 
-A coding agent improves the privileged code, the data and the training recipe until the policy succeeds.
+A coding agent writes the initial privileged code for the task, collects demonstrations from it and trains the initial policy. It then improves the code, the data and the training recipe until the policy succeeds.
 
 **Prompt**, given to the coding agent:
 
@@ -75,7 +75,7 @@ A coding agent improves the privileged code, the data and the training recipe un
 Set up github.com/XinyueZhuXY/agentic-data-curation and run Agentic Data Curation on MimicGen Coffee.
 ```
 
-**Input video:** none. This module takes the prompt and the task's initial privileged code, which comes with the repository.
+**Input video:** none. This module takes only the prompt. For the released tasks the initial privileged code already comes with the repository; for a new task the agent writes it first.
 
 **Output**, for reference: the *MimicGen Coffee* policy before (left) and after (right) Agentic Data Curation. Click it for the [full clip](media/agentic_data_curation_output_coffee.mp4) (12 s).
 
