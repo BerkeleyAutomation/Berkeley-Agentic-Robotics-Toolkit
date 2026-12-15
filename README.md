@@ -1,27 +1,35 @@
 # Agentic Robotics Toolkit
 
-One repository for four modules, each a git submodule. To use one, open a coding agent such as Claude Code in this folder and paste its prompt below.
+One repository for seven modules, each a git submodule. To use one, open a coding agent such as Claude Code in this folder and paste its prompt below.
 
 | Module | Folder | Input | Output |
 |---|---|---|---|
 | [RoboSimStudio](#robosimstudio) | [`robosimstudio/`](https://github.com/robosimstudio/robosimstudio) | A video and a prompt | A physics simulation of the task |
 | [Graph-as-Policy](#graph-as-policy) | [`graph-as-policy/`](https://github.com/graph-robots/graph-as-policy) | A prompt | A robot policy, as a graph of skills |
+| [open-robot-skills](#open-robot-skills) | [`open-robot-skills/`](https://github.com/graph-robots/open-robot-skills) | Nothing; Graph-as-Policy reads it | The skills and tools that policy graphs are built from |
+| [agentic-self-learning](#agentic-self-learning) | [`agentic-self-learning/`](https://github.com/graph-robots/agentic-self-learning) | A RoboSimStudio task and an instruction | A policy graph, improved from simulation feedback |
 | [ARISE Harness](#arise-harness) | [`arise-harness/`](https://github.com/XinyueZhuXY/ARISE-harness) | A prompt | A vision-based code program for a simulated task, checked on held-out scenes |
 | [Agentic Data Curation](#agentic-data-curation) | [`agentic-data-curation/`](https://github.com/XinyueZhuXY/agentic-data-curation) | A prompt and a task's initial privileged code | Curated data and a policy trained on it |
+| [VABAR](#vabar) | [`VABAR/`](https://github.com/BerkeleyAutomation/VABAR) | A task, and a policy or graph to run on it | Success rates on six benchmark task classes |
 
-## Get the code
+## Quick start
 
-```bash
-git clone --recurse-submodules https://github.com/ehehee/agentic-robotics-toolkit.git
+We provide a [setup guide](docs/setup.md) for cloning the toolkit and setting up each module. Alternatively, you can hand the whole job to a coding agent such as Claude Code or Codex by simply providing the following prompt:
+
+```text
+Set up https://github.com/ehehee/agentic-robotics-toolkit
+and [what you want to do, for example: create a simulation for the video at [Your Video Path]].
 ```
 
-If you already cloned without the submodules:
+The agent clones the toolkit and follows the setup guide for the one module the task needs. It works from [`AGENTS.md`](AGENTS.md), a map of the modules, and from the skills in [`.claude/skills/`](.claude/skills), one for each kind of task.
 
-```bash
-git submodule update --init --recursive
-```
+> [!TIP]
+> 1. Already cloned? Open the agent in this folder and paste one of the module prompts below.
+> 2. Not sure which module you need? Ask "What is this toolkit, and which part fits what I want to do?"
+> 3. The agent is told to say what a step will download or cost, and to wait for your yes, before a long run.
+> 4. It is told never to move a real robot until you confirm that specific run.
 
-This repository and `arise-harness` are private, so you need access to both. Each module has its own setup; follow the README in its folder.
+This repository and `arise-harness` are private, so you and your agent need access to both.
 
 ## RoboSimStudio
 
@@ -57,14 +65,39 @@ Pack all the grocery items into the basket.
 
 [![A robot arm packing grocery items into a basket](media/graph_as_policy_output_grocery_packing.gif)](media/graph_as_policy_output_grocery_packing.mp4)
 
-To generate the graph yourself, the [grocery example](https://github.com/graph-robots/graph-as-policy/tree/main/examples/grocery_packing) uses a differently worded prompt:
+To generate the graph yourself, give the coding agent the wording that the [grocery example](https://github.com/graph-robots/graph-as-policy/tree/main/examples/grocery_packing) uses:
 
-```bash
-uv run gap generate "Pick all the objects and place them in the basket" \
-    --provider vertex --model gemini-3.1-pro-preview
+```text
+Set up github.com/graph-robots/graph-as-policy, generate a graph for "Pick all the objects and place them in the basket" and run it in simulation.
 ```
 
-This also needs [open-robot-skills](https://github.com/graph-robots/open-robot-skills), cloned next to `graph-as-policy/`, and credentials for a model provider.
+The example generates it with Vertex and `gemini-3.1-pro-preview`, so this needs credentials for a model provider. It also needs [open-robot-skills](https://github.com/graph-robots/open-robot-skills) next to `graph-as-policy/`, which is where this toolkit puts it.
+
+## open-robot-skills
+
+The library that Graph-as-Policy builds graphs from: skill bundles (how to perceive, grasp and transport), tool bundles (models such as SAM3 and cuRobo) and policy bundles. Each bundle is one directory with a `SKILL.md`.
+
+**Prompt**, given to the coding agent:
+
+```text
+What robot skills and tools are in this toolkit, and which of them can run on this machine?
+```
+
+**Input video:** none. This module has no run of its own: Graph-as-Policy finds the folder next to its own and reads it.
+
+## agentic-self-learning
+
+A coding agent writes a Graph-as-Policy policy, runs it on a RoboSimStudio task, reads structured feedback about what happened, and rewrites the policy.
+
+**Prompt**, given to the coding agent:
+
+```text
+Set up github.com/graph-robots/agentic-self-learning and run self-learning on the cube_in_tray example.
+```
+
+**Input video:** none. This module takes a RoboSimStudio task and an instruction. In the example, one arm picks up a red cube and puts it in a tray.
+
+The run starts a second agent session, which stops at a cost limit (`max_usd` in the config, 15.0 by default).
 
 ## ARISE Harness
 
@@ -94,13 +127,26 @@ Set up github.com/XinyueZhuXY/agentic-data-curation and run Agentic Data Curatio
 
 [![MimicGen Coffee policy before and after Agentic Data Curation](media/agentic_data_curation_output_coffee.gif)](media/agentic_data_curation_output_coffee.mp4)
 
-To evaluate a released policy without running an agent, run `bash try.sh` in the module's folder.
+To evaluate a released policy without running Agentic Data Curation itself, ask instead:
 
-## Update the modules
-
-Each submodule is pinned to one commit. To move all four to the latest `main`:
-
-```bash
-git submodule update --remote
-git commit -am "Update modules"
+```text
+Set up github.com/XinyueZhuXY/agentic-data-curation and evaluate the released MimicGen Coffee policy.
 ```
+
+## VABAR
+
+A benchmark for robots that repeat one job across a known range of variation: six manipulation task classes (tool sorting, tool hanging, gear meshing, syringe packing, cable insertion, cable routing), each at two levels with 30 seeded instances. It runs on RoboSimStudio, and every task ships a scripted solution and reference Graph-as-Policy graphs.
+
+**Prompt**, given to the coding agent:
+
+```text
+Set up github.com/BerkeleyAutomation/VABAR and run the scripted solution for a tool-hanging task, with video.
+```
+
+**Input video:** none. This module takes a task and a policy to run on it.
+
+Running the reference graphs needs more than the scripted solutions do. VABAR's [`docs/running_graphs.md`](https://github.com/BerkeleyAutomation/VABAR/blob/main/docs/running_graphs.md) pins the revisions of open-robot-skills and Graph-as-Policy its graphs were measured with, and they are not the ones in this toolkit.
+
+## Maintaining the toolkit
+
+Each submodule is pinned to one commit. The setup guide says how to [update the modules](docs/setup.md#updating-the-modules), and [`docs/agent-acceptance.md`](docs/agent-acceptance.md) has prompts for checking that the agent guide still works afterwards.
