@@ -6,7 +6,7 @@ One repository for four modules, each a git submodule. To use one, open a coding
 |---|---|---|---|
 | [RoboSimStudio](#robosimstudio) | [`robosimstudio/`](https://github.com/robosimstudio/robosimstudio) | A video and a prompt | A physics simulation of the task |
 | [Graph-as-Policy](#graph-as-policy) | [`graph-as-policy/`](https://github.com/graph-robots/graph-as-policy) | A prompt | A robot policy, as a graph of skills |
-| [ARISE](#arise) | [`arise/`](https://github.com/XinyueZhuXY/ARISE) | A prompt | Initial privileged code for a simulated task, as a graph checked on held-out scenes |
+| [ARISE Harness](#arise-harness) | [`arise/`](https://github.com/XinyueZhuXY/ARISE-harness) | A prompt | Initial privileged code for a simulated task, as a graph checked on held-out scenes |
 | [Agentic Data Curation](#agentic-data-curation) | [`agentic-data-curation/`](https://github.com/XinyueZhuXY/agentic-data-curation) | A prompt and a task's initial privileged code | Curated data and a policy trained on it |
 
 ## Get the code
@@ -66,14 +66,14 @@ uv run gap generate "Pick all the objects and place them in the basket" \
 
 This also needs [open-robot-skills](https://github.com/graph-robots/open-robot-skills), cloned next to `graph-as-policy/`, and credentials for a model provider.
 
-## ARISE
+## ARISE Harness
 
-ARISE (AR Iterative Self-Improvement Harness) is a harness in which a coding agent writes a vision-based code program for a simulated robot task and refines it until it succeeds at a high success rate on held-out scenes.
+ARISE Harness (AR Iterative Self-Improvement Harness) is a harness in which a coding agent writes a vision-based code program for a simulated robot task and refines it until it succeeds at a high success rate on held-out scenes.
 
 **Prompt**, given to the coding agent:
 
 ```text
-Set up github.com/XinyueZhuXY/ARISE and write a graph for MimicGen Coffee.
+Set up github.com/XinyueZhuXY/ARISE-harness and write a vision-based code program for MimicGen Coffee.
 ```
 
 **Input video:** none. This module takes only the prompt.

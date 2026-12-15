@@ -12,5 +12,5 @@
 	branch = main
 [submodule "arise"]
 	path = arise
-	url = https://github.com/XinyueZhuXY/ARISE.git
+	url = https://github.com/XinyueZhuXY/ARISE-harness.git
 	branch = main
