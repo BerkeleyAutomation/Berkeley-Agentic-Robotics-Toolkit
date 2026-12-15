@@ -75,7 +75,7 @@ A coding agent writes the initial privileged code for the task, collects demonst
 Set up github.com/XinyueZhuXY/agentic-data-curation and run Agentic Data Curation on MimicGen Coffee.
 ```
 
-**Input video:** none. This module takes only the prompt. For the released tasks the initial privileged code already comes with the repository; for a new task the agent writes it first.
+**Input video:** none. This module takes only the prompt.
 
 **Output**, for reference: on *MimicGen Coffee*, the initial policy jams the pod and cannot close the lid (left); after Agentic Data Curation, the policy inserts the pod and closes the lid (right). Click it for the [full clip](media/agentic_data_curation_output_coffee.mp4) (14 s).
 
