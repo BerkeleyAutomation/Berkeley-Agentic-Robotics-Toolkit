@@ -1,0 +1,12 @@
+[submodule "graph-as-policy"]
+	path = graph-as-policy
+	url = https://github.com/graph-robots/graph-as-policy.git
+	branch = main
+[submodule "robosimstudio"]
+	path = robosimstudio
+	url = https://github.com/robosimstudio/robosimstudio.git
+	branch = main
+[submodule "agentic-data-curation"]
+	path = agentic-data-curation
+	url = https://github.com/ehehee/agentic-data-curation.git
+	branch = main

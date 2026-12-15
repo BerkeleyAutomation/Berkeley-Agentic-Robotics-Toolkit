@@ -1,0 +1,83 @@
+# Agentic Robotics Toolkit
+
+One repository for three modules, each a git submodule. For each module, this page gives the exact prompt and the input video.
+
+| Module | Folder | Input | Output |
+|---|---|---|---|
+| [RoboSimStudio](#robosimstudio) | [`robosimstudio/`](https://github.com/robosimstudio/robosimstudio) | A video and a prompt | A physics simulation of the task |
+| [Graph-as-Policy](#graph-as-policy) | [`graph-as-policy/`](https://github.com/graph-robots/graph-as-policy) | A prompt | A robot policy, as a graph of skills |
+| [Agentic Data Curation](#agentic-data-curation) | [`agentic-data-curation/`](https://github.com/ehehee/agentic-data-curation) | To be added | To be added |
+
+## Get the code
+
+```bash
+git clone --recurse-submodules https://github.com/ehehee/agentic-robotics-toolkit.git
+```
+
+If you already cloned without the submodules:
+
+```bash
+git submodule update --init --recursive
+```
+
+This repository and `agentic-data-curation` are private, so you need access to both. Each module has its own setup; follow the README in its folder.
+
+## RoboSimStudio
+
+A coding agent rebuilds a real manipulation task in simulation from a video.
+
+**Prompt**, given to the coding agent together with the video:
+
+```text
+Set up github.com/robosimstudio/robosimstudio and create a simulation for @wipe_the_bar.mov
+```
+
+**Input video**, `wipe_the_bar.mov`: two robot arms wipe a metal bar with a sponge. The preview plays at 4x; click it for the [full clip](media/robosimstudio_input_wipe_the_bar.mp4) (36 s).
+
+[![Two robot arms wiping a metal bar with a sponge](media/robosimstudio_input_wipe_the_bar.gif)](media/robosimstudio_input_wipe_the_bar.mp4)
+
+The prompt and the clip are from the [project page](https://robosimstudio.github.io/). The clip is the page's web version (1280x720, no sound), not the original `.mov`.
+
+To use your own video, see the [install guide](https://github.com/robosimstudio/robosimstudio/blob/main/examples/install.md) and the [live studio guide](https://github.com/robosimstudio/robosimstudio/blob/main/examples/live/README.md).
+
+## Graph-as-Policy
+
+Agents turn a task sentence into a checked graph of robot skills, and the graph runs in simulation or on a real robot.
+
+**Prompt**, as shown on the [project page](https://graph-robots.github.io/gap/):
+
+```text
+Pack all the grocery items into the basket.
+```
+
+**Input video:** none. This module takes only the prompt.
+
+**Output**, for reference: the grocery-packing graph running on a real robot. The source clip is already sped up and the preview plays it 3x faster; click it for the [full clip](media/graph_as_policy_output_grocery_packing.mp4) (28 s).
+
+[![A robot arm packing grocery items into a basket](media/graph_as_policy_output_grocery_packing.gif)](media/graph_as_policy_output_grocery_packing.mp4)
+
+To generate the graph yourself, the [grocery example](https://github.com/graph-robots/graph-as-policy/tree/main/examples/grocery_packing) uses a differently worded prompt:
+
+```bash
+uv run gap generate "Pick all the objects and place them in the basket" \
+    --provider vertex --model gemini-3.1-pro-preview
+```
+
+This also needs [open-robot-skills](https://github.com/graph-robots/open-robot-skills), cloned next to `graph-as-policy/`, and credentials for a model provider.
+
+## Agentic Data Curation
+
+The submodule is a placeholder for now.
+
+**Prompt:** to be added.
+
+**Input video:** to be added.
+
+## Update the modules
+
+Each submodule is pinned to one commit. To move all three to the latest `main`:
+
+```bash
+git submodule update --remote
+git commit -am "Update modules"
+```
