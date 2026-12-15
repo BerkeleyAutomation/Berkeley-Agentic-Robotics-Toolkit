@@ -68,7 +68,7 @@ This also needs [open-robot-skills](https://github.com/graph-robots/open-robot-s
 
 ## ARISE
 
-ARISE (AR Iterative Self-Improvement Harness) is the first step of Agentic Data Curation. A coding agent writes a Graph-as-Policy program for a simulated task and refines it until it succeeds on held-out scenes.
+ARISE (AR Iterative Self-Improvement Harness) is a harness in which a coding agent writes privileged code for a simulated robot task, as a Graph-as-Policy program, and refines it until it succeeds on held-out scenes.
 
 **Prompt**, given to the coding agent:
 
