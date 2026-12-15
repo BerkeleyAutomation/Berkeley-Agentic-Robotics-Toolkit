@@ -6,7 +6,7 @@ One repository for four modules, each a git submodule. To use one, open a coding
 |---|---|---|---|
 | [RoboSimStudio](#robosimstudio) | [`robosimstudio/`](https://github.com/robosimstudio/robosimstudio) | A video and a prompt | A physics simulation of the task |
 | [Graph-as-Policy](#graph-as-policy) | [`graph-as-policy/`](https://github.com/graph-robots/graph-as-policy) | A prompt | A robot policy, as a graph of skills |
-| [ARISE Harness](#arise-harness) | [`arise/`](https://github.com/XinyueZhuXY/ARISE-harness) | A prompt | A vision-based code program for a simulated task, checked on held-out scenes |
+| [ARISE Harness](#arise-harness) | [`arise-harness/`](https://github.com/XinyueZhuXY/ARISE-harness) | A prompt | A vision-based code program for a simulated task, checked on held-out scenes |
 | [Agentic Data Curation](#agentic-data-curation) | [`agentic-data-curation/`](https://github.com/XinyueZhuXY/agentic-data-curation) | A prompt and a task's initial privileged code | Curated data and a policy trained on it |
 
 ## Get the code
@@ -21,7 +21,7 @@ If you already cloned without the submodules:
 git submodule update --init --recursive
 ```
 
-This repository and `arise` are private, so you need access to both. Each module has its own setup; follow the README in its folder.
+This repository and `arise-harness` are private, so you need access to both. Each module has its own setup; follow the README in its folder.
 
 ## RoboSimStudio
 

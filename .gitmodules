@@ -10,7 +10,7 @@
 	path = agentic-data-curation
 	url = https://github.com/XinyueZhuXY/agentic-data-curation.git
 	branch = main
-[submodule "arise"]
-	path = arise
+[submodule "arise-harness"]
+	path = arise-harness
 	url = https://github.com/XinyueZhuXY/ARISE-harness.git
 	branch = main
