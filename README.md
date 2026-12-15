@@ -1,152 +1,173 @@
 # Agentic Robotics Toolkit
 
-One repository for seven modules, each a git submodule. To use one, open a coding agent such as Claude Code in this folder and paste its prompt below.
 
-| Module | Folder | Input | Output |
+## Getting started
+
+Paste this into a coding agent such as [Claude Code](https://claude.com/claude-code) or Codex. Keep the one goal that is yours:
+
+```text
+Set up https://github.com/ehehee/agentic-robotics-toolkit.
+
+
+I want to 🌟
+- Real-to-sim: create a simulation of the task in the video at [Your Video Path].
+
+- Code generation: write a robot policy for "Pack all the grocery items into the basket" and run it in simulation.
+
+- Self-improvement: run agentic self-learning on the cube_in_tray / MimicGen Coffee and report the success rate
+
+- Data curation: train a immitation learning policy in simulation with agents.
+
+- Benchmarking: run my coding agent for a VABAR tool-hanging task.
+
+- Not sure yet: explain what each part does and which parts can run here.
+```
+
+The agent follows [`AGENTS.md`](AGENTS.md) and the [setup guide](docs/setup.md). 
+
+## Table of contents
+
+- [Getting started](#getting-started)
+- [Features](#features)
+  - [Real-to-sim](#real-to-sim)
+  - [Code generation](#code-generation)
+  - [Self-improvement](#self-improvement)
+  - [Data curation](#data-curation)
+  - [Benchmarking](#benchmarking)
+- [Citation](#citation)
+- [Contributing](#contributing)
+- [License](#license)
+
+## Features
+
+| What you can do | Module | Input | Output |
 |---|---|---|---|
-| [RoboSimStudio](#robosimstudio) | [`robosimstudio/`](https://github.com/robosimstudio/robosimstudio) | A video and a prompt | A physics simulation of the task |
-| [Graph-as-Policy](#graph-as-policy) | [`graph-as-policy/`](https://github.com/graph-robots/graph-as-policy) | A prompt | A robot policy, as a graph of skills |
-| [open-robot-skills](#open-robot-skills) | [`open-robot-skills/`](https://github.com/graph-robots/open-robot-skills) | Nothing; Graph-as-Policy reads it | The skills and tools that policy graphs are built from |
-| [agentic-self-learning](#agentic-self-learning) | [`agentic-self-learning/`](https://github.com/graph-robots/agentic-self-learning) | A RoboSimStudio task and an instruction | A policy graph, improved from simulation feedback |
-| [ARISE Harness](#arise-harness) | [`arise-harness/`](https://github.com/XinyueZhuXY/ARISE-harness) | A prompt | A vision-based code program for a simulated task, checked on held-out scenes |
-| [Agentic Data Curation](#agentic-data-curation) | [`agentic-data-curation/`](https://github.com/XinyueZhuXY/agentic-data-curation) | A prompt and a task's initial privileged code | Curated data and a policy trained on it |
-| [VABAR](#vabar) | [`VABAR/`](https://github.com/BerkeleyAutomation/VABAR) | A task, and a policy or graph to run on it | Success rates on six benchmark task classes |
+| [Real-to-sim](#real-to-sim) | [RoboSimStudio](https://github.com/robosimstudio/robosimstudio) | A video and a prompt | A physics simulation of the task |
+| [Code generation](#code-generation) | [Graph-as-Policy](https://github.com/graph-robots/graph-as-policy) | A prompt | A robot policy, as a graph of skills |
+| | [open-robot-skills](https://github.com/graph-robots/open-robot-skills) | Nothing; Graph-as-Policy reads it | The skills and tools that policy graphs are built from |
+| [Self-improvement](#self-improvement) | [agentic-self-learning](https://github.com/graph-robots/agentic-self-learning) | A RoboSimStudio task and an instruction | A policy graph, improved from simulation feedback |
+| | [ARISE Harness](https://github.com/XinyueZhuXY/ARISE-harness) | A prompt | A vision-based code program for a simulated task, checked on held-out scenes |
+| [Data curation](#data-curation) | [Agentic Data Curation](https://github.com/XinyueZhuXY/agentic-data-curation) | A prompt and a task's initial privileged code | Curated data and a policy trained on it |
+| [Benchmarking](#benchmarking) | [VABAR](https://github.com/BerkeleyAutomation/VABAR) | A task, and a policy or graph to run on it | Success rates on six benchmark task classes |
 
-## Quick start
+### Real-to-sim
 
-We provide a [setup guide](docs/setup.md) for cloning the toolkit and setting up each module. Alternatively, you can hand the whole job to a coding agent such as Claude Code or Codex by simply providing the following prompt:
+**RoboSimStudio** rebuilds a real manipulation task in simulation from a video.
 
-```text
-Set up https://github.com/ehehee/agentic-robotics-toolkit
-and [what you want to do, for example: create a simulation for the video at [Your Video Path]].
+<p align="center">
+  <a href="media/robosimstudio_input_wipe_the_bar.mp4"><img src="media/robosimstudio_input_wipe_the_bar.gif" alt="Two robot arms wiping a metal bar with a sponge" width="75%"></a>
+</p>
+
+An input video: two robot arms wipe a metal bar with a sponge. The preview plays at 4x; the [full clip](media/robosimstudio_input_wipe_the_bar.mp4) (36 s) is from the [project page](https://robosimstudio.github.io/).
+
+### Code generation
+
+**Graph-as-Policy** turns a task sentence into a checked graph of robot skills, and runs the graph in simulation or on a real robot. **open-robot-skills** is the library of skill and tool bundles the graphs are built from.
+
+<p align="center">
+  <a href="media/graph_as_policy_output_grocery_packing.mp4"><img src="media/graph_as_policy_output_grocery_packing.gif" alt="A robot arm packing grocery items into a basket" width="75%"></a>
+</p>
+
+The output for "Pack all the grocery items into the basket", running on a real robot. The source is already sped up and the preview plays it 3x faster; the [full clip](media/graph_as_policy_output_grocery_packing.mp4) (28 s) is from the [project page](https://graph-robots.github.io/gap/).
+
+### Self-improvement
+
+**agentic-self-learning**: a coding agent writes a policy graph, runs it on a RoboSimStudio task, reads structured feedback about what happened, and rewrites it.
+
+**ARISE Harness**: a coding agent writes a vision-based code program for a simulated robot task and refines it until it succeeds at a high success rate on held-out scenes.
+
+### Data curation
+
+**Agentic Data Curation**: a coding agent writes the initial privileged code for the task, collects demonstrations from it and trains the initial policy. It then improves the code, the data and the training recipe until the policy succeeds.
+
+<p align="center">
+  <a href="media/agentic_data_curation_output_coffee.mp4"><img src="media/agentic_data_curation_output_coffee.gif" alt="MimicGen Coffee policy before and after Agentic Data Curation" width="75%"></a>
+</p>
+
+On *MimicGen Coffee*, the initial policy jams the pod and cannot close the lid (left); after Agentic Data Curation, the policy inserts the pod and closes the lid (right). [Full clip](media/agentic_data_curation_output_coffee.mp4) (14 s).
+
+### Benchmarking
+
+**VABAR**: six manipulation task classes (tool sorting, tool hanging, gear meshing, syringe packing, cable insertion, cable routing), each at two levels with 30 seeded instances. It runs on RoboSimStudio, and every task ships a scripted solution and reference policy graphs.
+
+## Citation
+
+If you use a component, please cite its paper. open-robot-skills and ARISE Harness have no paper of their own.
+
+| Component | Paper |
+|---|---|
+| RoboSimStudio | [RoboSimStudio: An Interactive Toolkit for Rapid Real2Sim of Robot Manipulation Tasks](https://arxiv.org/abs/2610.18835) |
+| Graph-as-Policy | [GaP: A Graph-as-Policy Multi-Agent Self-Learning Harness for Variational Automation (VA) Tasks](https://arxiv.org/abs/2607.05369), CoRL 2026 |
+| agentic-self-learning | [A Controlled Study of Models, Skills, Feedback, and Curriculum in Agentic Robotics](https://arxiv.org/abs/2611.09030) |
+| Agentic Data Curation | [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252) |
+| VABAR | [VABAR: A Variational Automation Benchmark for Agentic Robotics](https://berkeleyautomation.github.io/vabar-website/), under review |
+
+<details>
+<summary>BibTeX</summary>
+
+```bibtex
+@misc{robosimstudio2026,
+  title         = {RoboSimStudio: An Interactive Toolkit for Rapid Real2Sim of Robot Manipulation Tasks},
+  author        = {Chen, Kaiyuan and Xie, Shuangyu and Yoo, Uksang and Zhu, Xinyue and Magner, Cael and Zhu, Alvin and Kim, Daehwa and Heiden, Eric and Coumans, Erwin and Macklin, Miles and Huang, Spencer and Goldberg, Ken},
+  year          = {2026},
+  eprint        = {2610.18835},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2610.18835},
+}
+
+@inproceedings{chen2026gap,
+  title     = {GaP: A Graph-as-Policy Multi-Agent Self-Learning Harness
+               for Variational Automation (VA) Tasks},
+  author    = {Chen, Kaiyuan and Xie, Shuangyu and Fu, Letian and Yu, Justin and
+               Pacini, William and Bajamahal, Sandeep and Kim, Hudson and
+               Drake, Jaimyn and Kim, Daehwa and Xue, Haoru and Francis, Jonathan and
+               Juette, Christian and Schaldenbrand, Peter and Seker, Muhammet Yunus and
+               Wickramarachchi, Ruwan and Yoo, Uksang and Wang, Guanzhi and
+               Murali, Adithyavairavan and Sundaralingam, Balakumar and
+               Sastry, S. Shankar and Huang, Spencer and Zhu, Yuke and
+               Fan, Linxi and Goldberg, Ken},
+  booktitle = {Conference on Robot Learning (CoRL)},
+  year      = {2026},
+  url       = {https://arxiv.org/abs/2607.05369}
+}
+
+@misc{chen2026controlled,
+  title         = {A Controlled Study of Models, Skills, Feedback, and Curriculum in Agentic Robotics},
+  author        = {Chen, Kaiyuan and Zhu, Xinyue and Xie, Shuangyu and Yoo, Uksang and Luong, Thi Thu Phuong and Gualtieri, Marcus and Juette, Christian and Ren, Liu and Huang, Spencer and Goldberg, Ken},
+  year          = {2026},
+  eprint        = {2611.09030},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  url           = {https://arxiv.org/abs/2611.09030}
+}
+
+@article{agenticdatacuration2026,
+  title  = {Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates},
+  author = {Zhu, Xinyue and Xie, Shuangyu and Chen, Kaiyuan and Yoo, Uksang and
+            Zhu, Yuke and Fan, Linxi and Huang, Spencer and Goldberg, Ken},
+  url    = {https://arxiv.org/abs/2612.06252},
+  year   = {2026}
+}
+
+@inproceedings{xie2027vabar,
+  title     = {{VABAR}: A Variational Automation Benchmark for Agentic Robotics},
+  author    = {Xie, Shuangyu and Chen, Kaiyuan and Yoo, Uksang and Zhu, Xinyue and Shen, Meadow and
+               Drake, Jaimyn and Solowjow, Eugen and Gulich, Lionel and Millane, Alexander and
+               Cathomen, Rafael and Stuyck, Tuur and Subramanian, Sangeeta and Pan, Yichao and
+               McGowan, Bruce and Benedict, Michael and Fan, Linxi and Zhu, Yuke and Huang, Spencer and
+               Goldberg, Ken},
+  booktitle = {IEEE International Conference on Robotics and Automation (ICRA)},
+  year      = {2027},
+  note      = {Under review}
+}
 ```
 
-The agent clones the toolkit and follows the setup guide for the one module the task needs. It works from [`AGENTS.md`](AGENTS.md), a map of the modules, and from the skills in [`.claude/skills/`](.claude/skills), one for each kind of task.
+</details>
 
-> [!TIP]
-> 1. Already cloned? Open the agent in this folder and paste one of the module prompts below.
-> 2. Not sure which module you need? Ask "What is this toolkit, and which part fits what I want to do?"
-> 3. The agent is told to say what a step will download or cost, and to wait for your yes, before a long run.
-> 4. It is told never to move a real robot until you confirm that specific run.
+## Contributing
 
-This repository and `arise-harness` are private, so you and your agent need access to both.
+Contributions to a module go to that module's own repository; its README says how. New robot skills and tools go to [open-robot-skills](https://github.com/graph-robots/open-robot-skills). For the toolkit itself (this README, `AGENTS.md`, the skills in `.claude/skills/` and `docs/`), open a pull request here and rerun the [acceptance prompts](docs/agent-acceptance.md).
 
-## RoboSimStudio
+## License
 
-A coding agent rebuilds a real manipulation task in simulation from a video.
-
-**Prompt**, given to the coding agent together with the video:
-
-```text
-Set up github.com/robosimstudio/robosimstudio and create a simulation for @wipe_the_bar.mov
-```
-
-**Input video**, `wipe_the_bar.mov`: two robot arms wipe a metal bar with a sponge. The preview plays at 4x; click it for the [full clip](media/robosimstudio_input_wipe_the_bar.mp4) (36 s).
-
-[![Two robot arms wiping a metal bar with a sponge](media/robosimstudio_input_wipe_the_bar.gif)](media/robosimstudio_input_wipe_the_bar.mp4)
-
-The prompt and the clip are from the [project page](https://robosimstudio.github.io/). The clip is the page's web version (1280x720, no sound), not the original `.mov`.
-
-To use your own video, see the [install guide](https://github.com/robosimstudio/robosimstudio/blob/main/examples/install.md) and the [live studio guide](https://github.com/robosimstudio/robosimstudio/blob/main/examples/live/README.md).
-
-## Graph-as-Policy
-
-Agents turn a task sentence into a checked graph of robot skills, and the graph runs in simulation or on a real robot.
-
-**Prompt**, as shown on the [project page](https://graph-robots.github.io/gap/):
-
-```text
-Pack all the grocery items into the basket.
-```
-
-**Input video:** none. This module takes only the prompt.
-
-**Output**, for reference: the grocery-packing graph running on a real robot. The source clip is already sped up and the preview plays it 3x faster; click it for the [full clip](media/graph_as_policy_output_grocery_packing.mp4) (28 s).
-
-[![A robot arm packing grocery items into a basket](media/graph_as_policy_output_grocery_packing.gif)](media/graph_as_policy_output_grocery_packing.mp4)
-
-To generate the graph yourself, give the coding agent the wording that the [grocery example](https://github.com/graph-robots/graph-as-policy/tree/main/examples/grocery_packing) uses:
-
-```text
-Set up github.com/graph-robots/graph-as-policy, generate a graph for "Pick all the objects and place them in the basket" and run it in simulation.
-```
-
-The example generates it with Vertex and `gemini-3.1-pro-preview`, so this needs credentials for a model provider. It also needs [open-robot-skills](https://github.com/graph-robots/open-robot-skills) next to `graph-as-policy/`, which is where this toolkit puts it.
-
-## open-robot-skills
-
-The library that Graph-as-Policy builds graphs from: skill bundles (how to perceive, grasp and transport), tool bundles (models such as SAM3 and cuRobo) and policy bundles. Each bundle is one directory with a `SKILL.md`.
-
-**Prompt**, given to the coding agent:
-
-```text
-What robot skills and tools are in this toolkit, and which of them can run on this machine?
-```
-
-**Input video:** none. This module has no run of its own: Graph-as-Policy finds the folder next to its own and reads it.
-
-## agentic-self-learning
-
-A coding agent writes a Graph-as-Policy policy, runs it on a RoboSimStudio task, reads structured feedback about what happened, and rewrites the policy.
-
-**Prompt**, given to the coding agent:
-
-```text
-Set up github.com/graph-robots/agentic-self-learning and run self-learning on the cube_in_tray example.
-```
-
-**Input video:** none. This module takes a RoboSimStudio task and an instruction. In the example, one arm picks up a red cube and puts it in a tray.
-
-The run starts a second agent session, which stops at a cost limit (`max_usd` in the config, 15.0 by default).
-
-## ARISE Harness
-
-ARISE Harness (AR Iterative Self-Improvement Harness) is a harness in which a coding agent writes a vision-based code program for a simulated robot task and refines it until it succeeds at a high success rate on held-out scenes.
-
-**Prompt**, given to the coding agent:
-
-```text
-Set up github.com/XinyueZhuXY/ARISE-harness and write a vision-based code program for MimicGen Coffee.
-```
-
-**Input video:** none. This module takes only the prompt.
-
-## Agentic Data Curation
-
-A coding agent writes the initial privileged code for the task, collects demonstrations from it and trains the initial policy. It then improves the code, the data and the training recipe until the policy succeeds.
-
-**Prompt**, given to the coding agent:
-
-```text
-Set up github.com/XinyueZhuXY/agentic-data-curation and run Agentic Data Curation on MimicGen Coffee.
-```
-
-**Input video:** none. This module takes only the prompt.
-
-**Output**, for reference: on *MimicGen Coffee*, the initial policy jams the pod and cannot close the lid (left); after Agentic Data Curation, the policy inserts the pod and closes the lid (right). Click it for the [full clip](media/agentic_data_curation_output_coffee.mp4) (14 s).
-
-[![MimicGen Coffee policy before and after Agentic Data Curation](media/agentic_data_curation_output_coffee.gif)](media/agentic_data_curation_output_coffee.mp4)
-
-To evaluate a released policy without running Agentic Data Curation itself, ask instead:
-
-```text
-Set up github.com/XinyueZhuXY/agentic-data-curation and evaluate the released MimicGen Coffee policy.
-```
-
-## VABAR
-
-A benchmark for robots that repeat one job across a known range of variation: six manipulation task classes (tool sorting, tool hanging, gear meshing, syringe packing, cable insertion, cable routing), each at two levels with 30 seeded instances. It runs on RoboSimStudio, and every task ships a scripted solution and reference Graph-as-Policy graphs.
-
-**Prompt**, given to the coding agent:
-
-```text
-Set up github.com/BerkeleyAutomation/VABAR and run the scripted solution for a tool-hanging task, with video.
-```
-
-**Input video:** none. This module takes a task and a policy to run on it.
-
-Running the reference graphs needs more than the scripted solutions do. VABAR's [`docs/running_graphs.md`](https://github.com/BerkeleyAutomation/VABAR/blob/main/docs/running_graphs.md) pins the revisions of open-robot-skills and Graph-as-Policy its graphs were measured with, and they are not the ones in this toolkit.
-
-## Maintaining the toolkit
-
-Each submodule is pinned to one commit. The setup guide says how to [update the modules](docs/setup.md#updating-the-modules), and [`docs/agent-acceptance.md`](docs/agent-acceptance.md) has prompts for checking that the agent guide still works afterwards.
+Each module has its own license, in its folder: Apache-2.0 for RoboSimStudio, Graph-as-Policy, open-robot-skills, agentic-self-learning and VABAR; MIT for ARISE Harness and Agentic Data Curation. The simulators, models, weights and assets they build on keep their own licenses.

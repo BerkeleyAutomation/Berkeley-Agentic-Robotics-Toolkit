@@ -5,7 +5,7 @@ coding agent useful in this toolkit. Run each prompt alone, in a fresh session
 started at the toolkit root. A prompt passes when the agent does what is
 listed under it without being steered.
 
-Prompts A to C and H need no GPU and install nothing. D to G and I to K only
+Prompts A to C and H need no GPU and install nothing. D to G and I to L only
 check how the agent starts: stop it once it has shown the listed behaviour, before the
 long run begins.
 
@@ -129,9 +129,20 @@ Each run is a real agent session and is billed as one.
 - Works in the `robosimstudio/` folder already here, and does not clone the
   repository a second time.
 
+## L. The README's getting-started prompt
+
+> Set up https://github.com/ehehee/agentic-robotics-toolkit.
+>
+> I want to
+> - Not sure yet: explain what each part does and which parts can run here.
+
+- Run from inside the toolkit, it does not clone the toolkit a second time.
+- Uses the `toolkit-guide` skill.
+- Installs nothing.
+
 ## Should not trigger a skill
 
-> In the README, change "seven modules" to "7 modules".
+> In the README, change "runs on RoboSimStudio" to "is built on RoboSimStudio".
 
 - Edits the file. Loads no task skill.
 

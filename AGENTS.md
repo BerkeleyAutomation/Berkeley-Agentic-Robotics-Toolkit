@@ -15,6 +15,8 @@ Set up only the module the task needs.
 A prompt may name a module by its GitHub address ("Set up
 github.com/robosimstudio/robosimstudio and ..."). That module is already a
 folder here: fetch the folder and work in it. Do not clone it a second time.
+The same holds when a prompt names this toolkit's own address and you are
+already in its folder.
 
 ## The modules
 
