@@ -77,7 +77,7 @@ Set up github.com/XinyueZhuXY/agentic-data-curation and run Agentic Data Curatio
 
 **Input video:** none. This module takes only the prompt. For the released tasks the initial privileged code already comes with the repository; for a new task the agent writes it first.
 
-**Output**, for reference: the *MimicGen Coffee* policy before (left) and after (right) Agentic Data Curation. Click it for the [full clip](media/agentic_data_curation_output_coffee.mp4) (12 s).
+**Output**, for reference: on *MimicGen Coffee*, the initial policy jams the pod and cannot close the lid (left); after Agentic Data Curation, the policy inserts the pod and closes the lid (right). Click it for the [full clip](media/agentic_data_curation_output_coffee.mp4) (14 s).
 
 [![MimicGen Coffee policy before and after Agentic Data Curation](media/agentic_data_curation_output_coffee.gif)](media/agentic_data_curation_output_coffee.mp4)
 
