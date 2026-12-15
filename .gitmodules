@@ -14,3 +14,15 @@
 	path = arise-harness
 	url = https://github.com/XinyueZhuXY/ARISE-harness.git
 	branch = main
+[submodule "agentic-self-learning"]
+	path = agentic-self-learning
+	url = https://github.com/graph-robots/agentic-self-learning.git
+	branch = main
+[submodule "open-robot-skills"]
+	path = open-robot-skills
+	url = https://github.com/graph-robots/open-robot-skills.git
+	branch = main
+[submodule "VABAR"]
+	path = VABAR
+	url = https://github.com/BerkeleyAutomation/VABAR.git
+	branch = main
