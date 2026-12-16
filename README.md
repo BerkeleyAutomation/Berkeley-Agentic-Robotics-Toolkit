@@ -54,6 +54,8 @@ The agent follows [`AGENTS.md`](AGENTS.md) and the [setup guide](docs/setup.md).
 
 **RoboSimStudio** rebuilds a real manipulation task in simulation from a video.
 
+[Code](https://github.com/robosimstudio/robosimstudio) · [Paper](https://arxiv.org/abs/2610.18835) · [Website](https://robosimstudio.github.io/)
+
 <p align="center">
   <a href="media/robosimstudio_input_wipe_the_bar.mp4"><img src="media/robosimstudio_input_wipe_the_bar.gif" alt="Two robot arms wiping a metal bar with a sponge" width="75%"></a>
 </p>
@@ -63,6 +65,8 @@ An input video: two robot arms wipe a metal bar with a sponge. The preview plays
 ### Code generation
 
 **Graph-as-Policy** turns a task sentence into a checked graph of robot skills, and runs the graph in simulation or on a real robot. **open-robot-skills** is the library of skill and tool bundles the graphs are built from.
+
+[Code](https://github.com/graph-robots/graph-as-policy) · [Paper](https://arxiv.org/abs/2607.05369) · [Website](https://graph-robots.github.io/gap/)
 
 <p align="center">
   <a href="media/graph_as_policy_output_grocery_packing.mp4"><img src="media/graph_as_policy_output_grocery_packing.gif" alt="A robot arm packing grocery items into a basket" width="75%"></a>
@@ -74,6 +78,8 @@ The output for "Pack all the grocery items into the basket", running on a real r
 
 **agentic-self-learning**: a controlled study of self-learning, where a coding agent writes a policy graph, runs it on a simulation task, reads structured feedback about what happened, and rewrites it.
 
+[Code](https://github.com/graph-robots/agentic-self-learning) · [Paper](https://arxiv.org/abs/2611.09030) · [Website](https://graph-robots.github.io/agentic-self-learning/)
+
 <p align="center">
   <a href="https://graph-robots.github.io/agentic-self-learning/"><img src="media/agentic_self_learning_learning_curves.png" alt="Held-out success and stage reward over self-learning iterations on seven tasks" width="100%"></a>
 </p>
@@ -81,6 +87,8 @@ The output for "Pack all the grocery items into the basket", running on a real r
 Held-out success (top) and stage reward (bottom) over self-learning iterations, on four MimicGen and three VABAR tasks. Purple then red is a curriculum that starts from privileged state and switches to perception at the dotted line; blue is perception only. Figure 10 of the [paper](https://arxiv.org/abs/2611.09030).
 
 **ARISE Harness**: an effective harness for improving robot programs, where a coding agent writes a vision-based code program for a simulated robot task and refines it until it succeeds at a high success rate on held-out scenes.
+
+[Code](https://github.com/XinyueZhuXY/ARISE-harness)
 
 <p align="center">
   <a href="media/arise_harness_practice.mp4"><img src="media/arise_harness_practice.gif" alt="A robot arm repeatedly practising placing a square nut on a peg, next to a success-rate curve rising to 100%" width="75%"></a>
@@ -92,6 +100,8 @@ The robot practises *MimicGen Square* again and again until it succeeds reliably
 
 **Agentic Data Curation**: fully autonomously, a coding agent writes privileged code for the task, collects demonstrations and trains a policy, then refines the code, the data and the training recipe to maximize policy success.
 
+[Code](https://github.com/XinyueZhuXY/agentic-data-curation) · [Paper](https://arxiv.org/abs/2612.06252) · [Website](https://xinyuezhu.com/agentic-data-curation/)
+
 <p align="center">
   <a href="media/agentic_data_curation_output_coffee.mp4"><img src="media/agentic_data_curation_output_coffee.gif" alt="MimicGen Coffee policy before and after Agentic Data Curation" width="75%"></a>
 </p>
@@ -101,6 +111,8 @@ On *MimicGen Coffee*, the initial policy jams the pod and cannot close the lid (
 ### Benchmarking
 
 **VABAR**: six manipulation task classes (tool sorting, tool hanging, gear meshing, syringe packing, cable insertion, cable routing), each at two levels with 30 seeded instances. It runs on RoboSimStudio, and every task ships a scripted solution and reference policy graphs.
+
+[Code](https://github.com/BerkeleyAutomation/VABAR) · [Website](https://berkeleyautomation.github.io/vabar-website/)
 
 <p align="center">
   <a href="https://berkeleyautomation.github.io/vabar-website/"><img src="media/vabar_task_classes.jpg" alt="The six VABAR task classes: tool sorting, tool hanging, gear meshing, syringe packing, cable insertion and cable routing" width="75%"></a>
