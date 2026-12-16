@@ -1,4 +1,4 @@
-# Agentic Robotics Toolkit
+# BART: A Berkeley Agentic Robotics Toolkit
 
 <p align="center">
   <img src="media/IMG_7942.PNG" alt="BART, a Berkeley Agentic Robotics Toolkit, in six panels: RoboSimStudio rebuilds a real demonstration in physics simulation; Graph-as-Policy writes a task as a graph of skills and runs it on a robot; ARISE raises success from 24.7% to 95.0% over 36 policy versions; Agentic Data Curation turns mixed demonstrations into one consistent strategy; Agentic Gripper Design builds a task-specific gripper; VABAR shows its six task classes" width="100%">
