@@ -62,10 +62,10 @@ The agent follows [`AGENTS.md`](AGENTS.md) and the [setup guide](docs/setup.md).
 **[RoboSimStudio](https://robosimstudio.github.io/)** rebuilds a real manipulation task in simulation from a video.
 
 <p align="center">
-  <a href="media/robosimstudio_input_wipe_the_bar.mp4"><img src="media/robosimstudio_input_wipe_the_bar.gif" alt="Two robot arms wiping a metal bar with a sponge" width="75%"></a>
+  <a href="media/robosimstudio_real_to_sim_wipe_the_bar.mp4"><img src="media/robosimstudio_real_to_sim_wipe_the_bar.gif" alt="A real robot wiping a bar with a sponge; the picture wipes across to the simulation of the same scene, then to a multiphysics view with force arrows and a pressure heat map on the sponge" width="75%"></a>
 </p>
 
-An input video: two robot arms wipe a metal bar with a sponge.
+From the [input video](media/robosimstudio_input_wipe_the_bar.mp4) of two robot arms wiping a bar with a sponge, to the simulation rebuilt from it, to its multiphysics view: rigid grippers, a soft sponge, and the contact force and pressure between them. Cut from the [RoboSimStudio](https://robosimstudio.github.io/) teaser.
 
 ### Code generation
 
