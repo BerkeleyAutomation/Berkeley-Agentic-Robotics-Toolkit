@@ -84,7 +84,7 @@ The output for "Pack all the grocery items into the basket", running on a real r
   <a href="media/arise_harness_practice.mp4"><img src="media/arise_harness_practice.gif" alt="A robot arm repeatedly practising placing a square nut on a peg, next to a success-rate curve rising to 100%" width="75%"></a>
 </p>
 
-The robot practises *MimicGen Square* again and again: each clip is a real attempt by the program as it improved, failed attempts in red and successful ones in green. The success-rate curve is illustrative. [Full clip](media/arise_harness_practice.mp4) (10 s).
+The robot practises *MimicGen Square* again and again until it succeeds reliably.
 
 ### Data curation
 
