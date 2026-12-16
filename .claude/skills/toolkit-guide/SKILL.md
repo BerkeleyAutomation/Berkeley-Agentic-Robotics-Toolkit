@@ -103,8 +103,8 @@ matters: it is the source, and it changes.
 - Start from the person's goal, not from the list of modules.
 - Show, where you can. Reference clips are in `media/`: the input video for
   RoboSimStudio (`robosimstudio_input_wipe_the_bar.mp4`), a Graph-as-Policy
-  graph packing groceries on a real robot
-  (`graph_as_policy_output_grocery_packing.mp4`), and a policy before and after
+  graph putting syringes into a sharps box on a real robot
+  (`graph_as_policy_output_syringe_packing.mp4`), and a policy before and after
   Agentic Data Curation (`agentic_data_curation_output_coffee.mp4`).
 - Use each module's own terms and define each once: twin, policy graph, skill
   and tool bundle, vision-based program, privileged code, held-out.

@@ -72,10 +72,21 @@ An input video: two robot arms wipe a metal bar with a sponge.
 **[Graph-as-Policy](https://graph-robots.github.io/gap/)** turns a task sentence into a checked graph of robot skills, and runs the graph in simulation or on a real robot. **[open-robot-skills](https://github.com/graph-robots/open-robot-skills)** is the library of skill and tool bundles the graphs are built from.
 
 <p align="center">
-  <a href="media/graph_as_policy_output_grocery_packing.mp4"><img src="media/graph_as_policy_output_grocery_packing.gif" alt="A robot arm packing grocery items into a basket" width="75%"></a>
+  <a href="media/graph_as_policy_output_syringe_packing.mp4"><img src="media/graph_as_policy_output_syringe_packing.gif" alt="Two robot arms putting syringes into a sharps box: one holds the box, the other picks the syringes from a tray" width="75%"></a>
 </p>
 
-The output for "Pack all the grocery items into the basket", running on a real robot.
+A policy graph putting five syringes into a sharps box on a real two-arm robot (video sped up). A coding agent wrote the graph and refined it over real runs with human feedback; Graph-as-Policy runs it.
+
+<details>
+<summary>Show the policy graph</summary>
+
+<p align="center">
+  <img src="media/graph_as_policy_syringe_packing_graph.svg" alt="The policy graph: stages look, choose, approach, grasp, lift, carry and drop, looping back to choose until no syringe is left, then finish; the recovery stages skip_it, put_back and let_go return to choose" width="100%">
+</p>
+
+Each grey box is a stage with its main steps; green routes are the normal flow, and red routes are taken when a stage fails.
+
+</details>
 
 ### Self-improvement
 
