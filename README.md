@@ -90,7 +90,7 @@ The robot practises *MimicGen Square* again and again until it succeeds reliably
 
 ### Data curation
 
-**Agentic Data Curation**: fully autonomously, a coding agent writes privileged code for the task, collects demonstrations and trains a policy, then refines the code, the data and the training recipe until the policy reaches a high success rate.
+**Agentic Data Curation**: fully autonomously, a coding agent writes privileged code for the task, collects demonstrations and trains a policy, then refines the code, the data and the training recipe to maximize policy success.
 
 <p align="center">
   <a href="media/agentic_data_curation_output_coffee.mp4"><img src="media/agentic_data_curation_output_coffee.gif" alt="MimicGen Coffee policy before and after Agentic Data Curation" width="75%"></a>
