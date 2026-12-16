@@ -84,7 +84,7 @@ Held-out success (top) and stage reward (bottom) over self-learning iterations, 
 
 #### ARISE Harness
 
-A practical harness design for improving robot programs, separate from the study above: a coding agent writes a vision-based code program for a simulated robot task and refines it until it succeeds at a high success rate on held-out scenes.
+An effective harness for improving robot programs: a coding agent writes a vision-based code program for a simulated robot task and refines it until it succeeds at a high success rate on held-out scenes.
 
 <p align="center">
   <a href="media/arise_harness_practice.mp4"><img src="media/arise_harness_practice.gif" alt="A robot arm repeatedly practising placing a square nut on a peg, next to a success-rate curve rising to 100%" width="75%"></a>
