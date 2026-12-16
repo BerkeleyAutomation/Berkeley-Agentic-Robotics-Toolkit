@@ -72,9 +72,7 @@ The output for "Pack all the grocery items into the basket", running on a real r
 
 ### Self-improvement
 
-#### agentic-self-learning
-
-A controlled study of self-learning: a coding agent writes a policy graph, runs it on a simulation task, reads structured feedback about what happened, and rewrites it.
+**agentic-self-learning**: a controlled study of self-learning, where a coding agent writes a policy graph, runs it on a simulation task, reads structured feedback about what happened, and rewrites it.
 
 <p align="center">
   <a href="https://graph-robots.github.io/agentic-self-learning/"><img src="media/agentic_self_learning_learning_curves.png" alt="Held-out success and stage reward over self-learning iterations on seven tasks" width="100%"></a>
@@ -82,9 +80,7 @@ A controlled study of self-learning: a coding agent writes a policy graph, runs 
 
 Held-out success (top) and stage reward (bottom) over self-learning iterations, on four MimicGen and three VABAR tasks. Purple then red is a curriculum that starts from privileged state and switches to perception at the dotted line; blue is perception only. Figure 10 of the [paper](https://arxiv.org/abs/2611.09030).
 
-#### ARISE Harness
-
-An effective harness for improving robot programs: a coding agent writes a vision-based code program for a simulated robot task and refines it until it succeeds at a high success rate on held-out scenes.
+**ARISE Harness**: an effective harness for improving robot programs, where a coding agent writes a vision-based code program for a simulated robot task and refines it until it succeeds at a high success rate on held-out scenes.
 
 <p align="center">
   <a href="media/arise_harness_practice.mp4"><img src="media/arise_harness_practice.gif" alt="A robot arm repeatedly practising placing a square nut on a peg, next to a success-rate curve rising to 100%" width="75%"></a>
