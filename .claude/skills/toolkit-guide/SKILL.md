@@ -1,6 +1,6 @@
 ---
 name: toolkit-guide
-description: Explains the Agentic Robotics Toolkit and picks the right module for a person's goal. Use when someone asks what this toolkit or repository is, what it can do, how its modules (RoboSimStudio, Graph-as-Policy, open-robot-skills, agentic-self-learning, ARISE Harness, Agentic Data Curation, VABAR) relate, where to start, what hardware or accounts they need, or which module fits their task.
+description: Explains BART (a Berkeley Agentic Robotics Toolkit) and picks the right module for a person's goal. Use when someone asks what BART, this toolkit or this repository is, what it can do, how its modules (RoboSimStudio, Graph-as-Policy, open-robot-skills, agentic-self-learning, ARISE Harness, Agentic Data Curation, VABAR) relate, where to start, what hardware or accounts they need, or which module fits their task.
 ---
 
 # Guiding a person through the toolkit
@@ -29,7 +29,8 @@ downloads, GPU time and API spend before starting it.
 
 ## The toolkit in a minute
 
-Seven projects in one checkout, one folder each:
+BART (a Berkeley Agentic Robotics Toolkit) is seven projects in one checkout,
+one folder each:
 
 - **RoboSimStudio** (`robosimstudio/`) rebuilds a real manipulation task in
   simulation from a video. The rebuilt scene is called a twin.

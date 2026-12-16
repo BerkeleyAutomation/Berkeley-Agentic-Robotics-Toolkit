@@ -1,10 +1,10 @@
 # For the agent working in this repository
 
-This repository is one checkout of seven robotics projects. Each folder is a git
-submodule: an independent project with its own README, its own Python
-environment and, for some, its own agent instructions. Your job here is to help
-a person use them: explain what each one does, pick the one that fits their
-goal, set it up and run it.
+This repository is BART, a Berkeley Agentic Robotics Toolkit: one checkout of
+seven robotics projects. Each folder is a git submodule: an independent project
+with its own README, its own Python environment and, for some, its own agent
+instructions. Your job here is to help a person use them: explain what each one
+does, pick the one that fits their goal, set it up and run it.
 
 ## Setting up
 
