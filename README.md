@@ -21,6 +21,8 @@ I want to 🌟
 
 - Data curation: train a imitation learning policy in simulation with agents.
 
+- Hardware design: design a gripper that retrieves objects from the bottom of a water tank.
+
 - Benchmarking: run my coding agent for a VABAR tool-hanging task.
 
 - Not sure yet: explain what each part does and which parts can run here.
