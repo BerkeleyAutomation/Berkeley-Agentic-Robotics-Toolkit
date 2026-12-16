@@ -72,7 +72,7 @@ The output for "Pack all the grocery items into the basket", running on a real r
 
 ### Self-improvement
 
-**agentic-self-learning**: a controlled study of self-learning, where a coding agent writes a policy graph, runs it on a simulation task, reads structured feedback about what happened, and rewrites it.
+**agentic-self-learning** is a controlled study of self-learning, in which a coding agent writes a policy graph, runs it on a simulation task, reads structured feedback about what happened, and rewrites it.
 
 <p align="center">
   <a href="https://graph-robots.github.io/agentic-self-learning/"><img src="media/agentic_self_learning_learning_curves.png" alt="Held-out success and stage reward over self-learning iterations on seven tasks" width="100%"></a>
@@ -80,7 +80,7 @@ The output for "Pack all the grocery items into the basket", running on a real r
 
 Held-out success (top) and stage reward (bottom) over self-learning iterations, on four MimicGen and three VABAR tasks. Purple then red is a curriculum that starts from privileged state and switches to perception at the dotted line; blue is perception only. Figure 10 of the [paper](https://arxiv.org/abs/2611.09030).
 
-**ARISE Harness**: an effective harness for improving robot programs, where a coding agent writes a vision-based code program for a simulated robot task and refines it until it succeeds at a high success rate on held-out scenes.
+**ARISE Harness** is an effective harness for improving robot programs, in which a coding agent writes a vision-based code program for a simulated robot task and refines it until it succeeds at a high success rate on held-out scenes.
 
 <p align="center">
   <a href="media/arise_harness_practice.mp4"><img src="media/arise_harness_practice.gif" alt="A robot arm repeatedly practising placing a square nut on a peg, next to a success-rate curve rising to 100%" width="75%"></a>
@@ -90,7 +90,7 @@ The robot practises *MimicGen Square* again and again until it succeeds reliably
 
 ### Data curation
 
-**Agentic Data Curation**: fully autonomously, a coding agent writes privileged code for the task, collects demonstrations and trains a policy, then refines the code, the data and the training recipe to maximize policy success.
+**Agentic Data Curation** is a fully autonomous pipeline in which a coding agent writes privileged code for the task, collects demonstrations and trains a policy, then refines the code, the data and the training recipe to maximize policy success.
 
 <p align="center">
   <a href="media/agentic_data_curation_output_coffee.mp4"><img src="media/agentic_data_curation_output_coffee.gif" alt="MimicGen Coffee policy before and after Agentic Data Curation" width="75%"></a>
@@ -100,7 +100,7 @@ On *MimicGen Coffee*, the initial policy jams the pod and cannot close the lid (
 
 ### Benchmarking
 
-**VABAR**: six manipulation task classes (tool sorting, tool hanging, gear meshing, syringe packing, cable insertion, cable routing), each at two levels with 30 seeded instances. It runs on RoboSimStudio, and every task ships a scripted solution and reference policy graphs.
+**VABAR** is a benchmark of six manipulation task classes (tool sorting, tool hanging, gear meshing, syringe packing, cable insertion, cable routing), each at two levels with 30 seeded instances. It runs on RoboSimStudio, and every task ships a scripted solution and reference policy graphs.
 
 <p align="center">
   <a href="https://berkeleyautomation.github.io/vabar-website/"><img src="media/vabar_task_classes.jpg" alt="The six VABAR task classes: tool sorting, tool hanging, gear meshing, syringe packing, cable insertion and cable routing" width="75%"></a>
