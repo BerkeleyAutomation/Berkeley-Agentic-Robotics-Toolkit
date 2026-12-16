@@ -73,6 +73,12 @@ The agent follows [`AGENTS.md`](AGENTS.md) and the [setup guide](docs/setup.md).
 
 From the [input video](media/robosimstudio_input_wipe_the_bar.mp4) of two robot arms wiping a bar with a sponge, to the simulation rebuilt from it, to its multiphysics view: rigid grippers, a soft sponge, and the contact force and pressure between them. Cut from the [RoboSimStudio](https://robosimstudio.github.io/) teaser.
 
+<p align="center">
+  <img src="media/real2sim2real_720.gif" alt="Card stacking from a human demonstration, to simulation, to two robot arms on the real workcell" width="75%">
+</p>
+
+Card stacking from a human demonstration (4×), to simulation (4×), to the real robot (5×).
+
 ### Code generation
 
 **[Graph-as-Policy](https://graph-robots.github.io/gap/)** turns a task sentence into a checked graph of robot skills, and runs the graph in simulation or on a real robot. **[open-robot-skills](https://github.com/graph-robots/open-robot-skills)** is the library of skill and tool bundles the graphs are built from.
