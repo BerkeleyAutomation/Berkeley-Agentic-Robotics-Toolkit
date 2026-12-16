@@ -82,6 +82,12 @@ Held-out success (top) and stage reward (bottom) over self-learning iterations, 
 
 **ARISE Harness**: a coding agent writes a vision-based code program for a simulated robot task and refines it until it succeeds at a high success rate on held-out scenes.
 
+<p align="center">
+  <a href="media/arise_harness_practice.mp4"><img src="media/arise_harness_practice.gif" alt="A robot arm repeatedly practising placing a square nut on a peg, next to a success-rate curve rising to 100%" width="75%"></a>
+</p>
+
+The robot practises *MimicGen Square* again and again: each clip is a real attempt by the program as it improved, failed attempts in red and successful ones in green. The success-rate curve is illustrative. [Full clip](media/arise_harness_practice.mp4) (10 s).
+
 ### Data curation
 
 **Agentic Data Curation**: a coding agent writes the initial privileged code for the task, collects demonstrations from it and trains the initial policy. It then improves the code, the data and the training recipe until the policy succeeds.
