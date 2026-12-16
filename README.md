@@ -58,7 +58,7 @@ The agent follows [`AGENTS.md`](AGENTS.md) and the [setup guide](docs/setup.md).
   <a href="media/robosimstudio_input_wipe_the_bar.mp4"><img src="media/robosimstudio_input_wipe_the_bar.gif" alt="Two robot arms wiping a metal bar with a sponge" width="75%"></a>
 </p>
 
-An input video: two robot arms wipe a metal bar with a sponge. The preview plays at 4x; the [full clip](media/robosimstudio_input_wipe_the_bar.mp4) (36 s) is from the [project page](https://robosimstudio.github.io/).
+An input video: two robot arms wipe a metal bar with a sponge.
 
 ### Code generation
 
@@ -68,7 +68,7 @@ An input video: two robot arms wipe a metal bar with a sponge. The preview plays
   <a href="media/graph_as_policy_output_grocery_packing.mp4"><img src="media/graph_as_policy_output_grocery_packing.gif" alt="A robot arm packing grocery items into a basket" width="75%"></a>
 </p>
 
-The output for "Pack all the grocery items into the basket", running on a real robot. The source is already sped up and the preview plays it 3x faster; the [full clip](media/graph_as_policy_output_grocery_packing.mp4) (28 s) is from the [project page](https://graph-robots.github.io/gap/).
+The output for "Pack all the grocery items into the basket", running on a real robot.
 
 ### Self-improvement
 
@@ -96,7 +96,7 @@ The robot practises *MimicGen Square* again and again until it succeeds reliably
   <a href="media/agentic_data_curation_output_coffee.mp4"><img src="media/agentic_data_curation_output_coffee.gif" alt="MimicGen Coffee policy before and after Agentic Data Curation" width="75%"></a>
 </p>
 
-On *MimicGen Coffee*, the initial policy jams the pod and cannot close the lid (left); after Agentic Data Curation, the policy inserts the pod and closes the lid (right). [Full clip](media/agentic_data_curation_output_coffee.mp4) (14 s).
+On *MimicGen Coffee*, the initial policy jams the pod and cannot close the lid (left); after Agentic Data Curation, the policy inserts the pod and closes the lid (right).
 
 ### Benchmarking
 
