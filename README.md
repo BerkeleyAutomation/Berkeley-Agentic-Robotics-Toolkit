@@ -16,7 +16,7 @@ I want to 🌟
 
 - Self-improvement: run agentic self-learning on the cube_in_tray / MimicGen Coffee and report the success rate
 
-- Data curation: train a immitation learning policy in simulation with agents.
+- Data curation: train a imitation learning policy in simulation with agents.
 
 - Benchmarking: run my coding agent for a VABAR tool-hanging task.
 
