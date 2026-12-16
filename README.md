@@ -72,7 +72,7 @@ The output for "Pack all the grocery items into the basket", running on a real r
 
 ### Self-improvement
 
-**agentic-self-learning**: a coding agent writes a policy graph, runs it on a RoboSimStudio task, reads structured feedback about what happened, and rewrites it.
+**agentic-self-learning**: a coding agent writes a policy graph, runs it on a simulation task, reads structured feedback about what happened, and rewrites it.
 
 <p align="center">
   <a href="https://graph-robots.github.io/agentic-self-learning/"><img src="media/agentic_self_learning_learning_curves.png" alt="Held-out success and stage reward over self-learning iterations on seven tasks" width="100%"></a>
