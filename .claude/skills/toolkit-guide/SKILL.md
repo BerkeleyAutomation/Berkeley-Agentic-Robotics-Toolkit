@@ -116,3 +116,8 @@ matters: it is the source, and it changes.
 
 open-robot-skills and ARISE Harness have no page of their own; their READMEs
 are the reference.
+
+The README's figure also shows Agentic Gripper Design (AGCCD), in which agents
+design a gripper mechanism and its controller for a task. It is not a module
+here and its code is not public: point the person to
+https://agentic-design.github.io/.

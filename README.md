@@ -113,7 +113,7 @@ The six task classes; the [project page](https://berkeleyautomation.github.io/va
 
 ## Citation
 
-If you use a component, please cite its paper. open-robot-skills and ARISE Harness have no paper of their own.
+If you use a component, please cite its paper. open-robot-skills and ARISE Harness have no paper of their own. Agentic Gripper Design, in the figure at the top, has no module here yet: its code is not public.
 
 | Component | Paper |
 |---|---|
@@ -122,6 +122,7 @@ If you use a component, please cite its paper. open-robot-skills and ARISE Harne
 | agentic-self-learning | [A Controlled Study of Models, Skills, Feedback, and Curriculum in Agentic Robotics](https://arxiv.org/abs/2611.09030) |
 | Agentic Data Curation | [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252) |
 | VABAR | [VABAR: A Variational Automation Benchmark for Agentic Robotics](https://berkeleyautomation.github.io/vabar-website/), under review |
+| Agentic Gripper Design | [AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing](https://agentic-design.github.io/), preprint |
 
 <details>
 <summary>BibTeX</summary>
@@ -180,6 +181,15 @@ If you use a component, please cite its paper. open-robot-skills and ARISE Harne
   booktitle = {IEEE International Conference on Robotics and Automation (ICRA)},
   year      = {2027},
   note      = {Under review}
+}
+
+@misc{yoo2026agccd,
+  title  = {AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing},
+  author = {Yoo, Uksang and Kourakin, Anton and Zhu, Alvin and Chen, Kaiyuan and
+            Xie, Shuangyu and Magner, Cael and Goldberg, Ken},
+  year   = {2026},
+  note   = {Preprint},
+  url    = {https://agentic-design.github.io/}
 }
 ```
 
