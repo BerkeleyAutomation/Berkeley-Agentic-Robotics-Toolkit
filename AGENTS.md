@@ -30,6 +30,11 @@ already in its folder.
 | `agentic-data-curation/` | A coding agent writes privileged code, collects demonstrations with it, trains a policy, and improves all three | A prompt and a benchmark task | Curated data and a policy trained on it | `AGENTS.md` |
 | `VABAR/` | A benchmark: six manipulation task classes on RoboSimStudio, each with a scripted solution and reference policy graphs | A task, and a policy or graph to run on it | Success rates and cycle times on frozen instances | `README.md`, then `docs/running_graphs.md` |
 
+**Hardware design has no folder.** The README also lists Agentic Gripper Design
+(AGCCD), in which agents design a gripper mechanism and its controller for a
+task. Its code is not public, so there is nothing here to set up or run. Say
+so, and point the person to https://agentic-design.github.io/.
+
 ## How they fit together
 
 1. **A real task becomes a simulation.** RoboSimStudio rebuilds it from a video.

@@ -1,6 +1,6 @@
 ---
 name: toolkit-guide
-description: Explains BART (a Berkeley Agentic Robotics Toolkit) and picks the right module for a person's goal. Use when someone asks what BART, this toolkit or this repository is, what it can do, how its modules (RoboSimStudio, Graph-as-Policy, open-robot-skills, agentic-self-learning, ARISE Harness, Agentic Data Curation, VABAR) relate, where to start, what hardware or accounts they need, or which module fits their task.
+description: Explains BART (a Berkeley Agentic Robotics Toolkit) and picks the right module for a person's goal. Use when someone asks what BART, this toolkit or this repository is, what it can do, how its modules (RoboSimStudio, Graph-as-Policy, open-robot-skills, agentic-self-learning, ARISE Harness, Agentic Data Curation, VABAR) relate, where to start, what hardware or accounts they need, which module fits their task, or about hardware or gripper design (Agentic Gripper Design, AGCCD).
 ---
 
 # Guiding a person through the toolkit
@@ -56,6 +56,11 @@ one folder each:
   cable routing), each at two levels with 30 frozen instances, and each with a
   scripted solution and reference policy graphs.
 
+One more project is in the README but has no folder: **Agentic Gripper Design**
+(AGCCD), the README's hardware-design feature, in which agents design a gripper
+mechanism and its controller for a task. Its code is not public, so there is
+nothing to set up or run.
+
 Together: a video becomes a simulation, a sentence becomes a policy graph, an
 agent writes and improves the policy, the policy is scored on benchmark tasks,
 a program that works becomes training data and a neural policy, and
@@ -72,6 +77,7 @@ Graph-as-Policy runs the result on a real arm.
 | A trained neural policy, or better data | Agentic Data Curation | `data-curation` | `bash try.sh` in `agentic-data-curation/` |
 | A policy scored on standard tasks, or a ready task to try | VABAR | `vabar-benchmark` | `uv sync`, then `uv run python -m vabar list` in `VABAR/` (about 12 GB) |
 | A graph running on a real arm | Graph-as-Policy | `task-to-policy-graph` | Read `graph-as-policy/docs/safety.md`; run the graph in simulation first |
+| A gripper designed for their task | Agentic Gripper Design | None | Nothing to run: say its code is not public and point to https://agentic-design.github.io/ |
 | To add what a robot can do | open-robot-skills | `task-to-policy-graph` | `uv run gap skills table` in `graph-as-policy/` |
 
 Each first step still installs that module's environment, so name the download
@@ -113,11 +119,7 @@ matters: it is the source, and it changes.
 | agentic-self-learning | https://graph-robots.github.io/agentic-self-learning/ | https://arxiv.org/abs/2611.09030 |
 | Agentic Data Curation | https://xinyuezhu.com/agentic-data-curation/ | https://arxiv.org/abs/2612.06252 |
 | VABAR | https://berkeleyautomation.github.io/vabar-website/ | Under review; see its README's citation |
+| Agentic Gripper Design | https://agentic-design.github.io/ | Preprint; linked from its page |
 
 open-robot-skills and ARISE Harness have no page of their own; their READMEs
 are the reference.
-
-The README's figure also shows Agentic Gripper Design (AGCCD), in which agents
-design a gripper mechanism and its controller for a task. It is not a module
-here and its code is not public: point the person to
-https://agentic-design.github.io/.

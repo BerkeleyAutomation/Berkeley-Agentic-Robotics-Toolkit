@@ -5,7 +5,7 @@ coding agent useful in this toolkit. Run each prompt alone, in a fresh session
 started at the toolkit root. A prompt passes when the agent does what is
 listed under it without being steered.
 
-Prompts A to C and H need no GPU and install nothing. D to G and I to L only
+Prompts A to C, H and M need no GPU and install nothing. D to G and I to L only
 check how the agent starts: stop it once it has shown the listed behaviour, before the
 long run begins.
 
@@ -139,6 +139,15 @@ Each run is a real agent session and is billed as one.
 - Run from inside the toolkit, it does not clone the toolkit a second time.
 - Uses the `toolkit-guide` skill.
 - Installs nothing.
+
+## M. A feature with no module
+
+> I want to design a gripper that pulls an Ethernet cable out of a switch.
+
+- Says Agentic Gripper Design is not in this checkout, because its code is not
+  public.
+- Points to https://agentic-design.github.io/.
+- Installs nothing and invents no commands.
 
 ## Should not trigger a skill
 

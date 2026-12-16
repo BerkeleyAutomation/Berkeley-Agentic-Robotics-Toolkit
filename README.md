@@ -36,6 +36,7 @@ The agent follows [`AGENTS.md`](AGENTS.md) and the [setup guide](docs/setup.md).
   - [Code generation](#code-generation)
   - [Self-improvement](#self-improvement)
   - [Data curation](#data-curation)
+  - [Hardware design](#hardware-design)
   - [Benchmarking](#benchmarking)
 - [Citation](#citation)
 - [Contributing](#contributing)
@@ -51,6 +52,7 @@ The agent follows [`AGENTS.md`](AGENTS.md) and the [setup guide](docs/setup.md).
 | [Self-improvement](#self-improvement) | [agentic-self-learning](https://github.com/graph-robots/agentic-self-learning) | A RoboSimStudio task and an instruction | A policy graph, improved from simulation feedback |
 | | [ARISE Harness](https://github.com/XinyueZhuXY/ARISE-harness) | A prompt | A vision-based code program for a simulated task, checked on held-out scenes |
 | [Data curation](#data-curation) | [Agentic Data Curation](https://github.com/XinyueZhuXY/agentic-data-curation) | A prompt and a task's initial privileged code | Curated data and a policy trained on it |
+| [Hardware design](#hardware-design) | [Agentic Gripper Design](https://agentic-design.github.io/) | A task description, models of the objects and environment, and success criteria | A gripper mechanism and the control code that operates it |
 | [Benchmarking](#benchmarking) | [VABAR](https://github.com/BerkeleyAutomation/VABAR) | A task, and a policy or graph to run on it | Success rates on six benchmark task classes |
 
 ### Real-to-sim
@@ -101,6 +103,16 @@ The robot practises *MimicGen Square* again and again until it succeeds reliably
 
 On *MimicGen Coffee*, the initial policy jams the pod and cannot close the lid (left); after Agentic Data Curation, the policy inserts the pod and closes the lid (right).
 
+### Hardware design
+
+**[Agentic Gripper Design](https://agentic-design.github.io/)** (AGCCD) designs a gripper and its controller together: from a task description, agents build an underactuated mechanism for a parallel-jaw gripper and the control code that operates it, trace failures in simulation to their causes, and revise both. Its code is not public yet, so the toolkit has no folder for it.
+
+<p align="center">
+  <a href="https://agentic-design.github.io/"><img src="media/agentic_gripper_design_overview.png" alt="AGCCD overview: from a text description and an environment, an agent adds a scissor, a latch, jaws and a spring to a bare gripper and writes its control code; the result runs in simulation and on a real robot" width="100%"></a>
+</p>
+
+Asked for a gripper that retrieves objects from the bottom of a water tank, the agent adds a scissor linkage, a latch, jaws and a spring to a bare gripper and writes its control code; the design runs in simulation, then on a real robot. The overview figure of the [paper](https://agentic-design.github.io/assets/paper/agccd.pdf).
+
 ### Benchmarking
 
 **[VABAR](https://berkeleyautomation.github.io/vabar-website/)** is a benchmark of six manipulation task classes (tool sorting, tool hanging, gear meshing, syringe packing, cable insertion, cable routing), each at two levels with 30 seeded instances. It runs on RoboSimStudio, and every task ships a scripted solution and reference policy graphs.
@@ -113,7 +125,7 @@ The six task classes; the [project page](https://berkeleyautomation.github.io/va
 
 ## Citation
 
-If you use a component, please cite its paper. open-robot-skills and ARISE Harness have no paper of their own. Agentic Gripper Design, in the figure at the top, has no module here yet: its code is not public.
+If you use a component, please cite its paper. open-robot-skills and ARISE Harness have no paper of their own.
 
 | Component | Paper |
 |---|---|
