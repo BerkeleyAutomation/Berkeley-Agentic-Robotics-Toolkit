@@ -91,7 +91,7 @@ before running it.
 | Graph-as-Policy | 3.10 or newer | One NVIDIA GPU with 24 GB or more, Linux with EGL | An LLM API key (OpenRouter or Vertex); `HF_TOKEN` with SAM3 access |
 | open-robot-skills | Installed through Graph-as-Policy, one environment per tool bundle | As its bundles declare; cuRobo compiles CUDA and needs `CUDA_HOME` | `HF_TOKEN` for gated weights |
 | agentic-self-learning | 3.12 | NVIDIA GPU | `claude` logged in, or `codex` |
-| ARISE Harness | One environment per benchmark, built by its setup script | Linux with an NVIDIA GPU | The `claude` CLI; access to its private repository |
+| ARISE Harness | One environment per benchmark, built by its setup script | Linux with an NVIDIA GPU | The `claude` CLI |
 | Agentic Data Curation | One environment per benchmark, built by its setup script | Linux with an NVIDIA GPU | A coding-agent CLI, for the agent scripts |
 | VABAR | 3.12 | Linux with an NVIDIA GPU | None for the scripted solutions; `HF_TOKEN` and a VLM for the perception graphs |
 

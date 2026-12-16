@@ -9,7 +9,7 @@
 Paste this into a coding agent such as [Claude Code](https://claude.com/claude-code) or Codex. Keep the one goal that is yours:
 
 ```text
-Set up https://github.com/ehehee/agentic-robotics-toolkit.
+Set up https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit.
 
 
 I want to 🌟

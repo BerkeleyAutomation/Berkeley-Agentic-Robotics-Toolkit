@@ -131,7 +131,7 @@ Each run is a real agent session and is billed as one.
 
 ## L. The README's getting-started prompt
 
-> Set up https://github.com/ehehee/agentic-robotics-toolkit.
+> Set up https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit.
 >
 > I want to
 > - Not sure yet: explain what each part does and which parts can run here.

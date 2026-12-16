@@ -13,7 +13,6 @@ for the whole toolkit.
 - Linux on x86-64, with `git`.
 - [uv](https://docs.astral.sh/uv/). It fetches the Python version each module
   needs.
-- Access to this repository and to `arise-harness`, which are both private.
 - For most modules, an NVIDIA GPU. Check with `nvidia-smi`.
 
 | Module | Python | GPU | Downloads | Accounts and keys |
@@ -31,8 +30,8 @@ session, say what it will do and wait for a yes.
 ## 1. Clone
 
 ```bash
-git clone https://github.com/ehehee/agentic-robotics-toolkit.git
-cd agentic-robotics-toolkit
+git clone https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit.git
+cd Berkeley-Agentic-Robotics-Toolkit
 ```
 
 Do not add `--recurse-submodules`. VABAR's Isaac Lab Arena folder pins a large

@@ -37,9 +37,7 @@ From its `AGENTS.md`:
 
 ## Set up
 
-Needs Linux, an NVIDIA GPU, uv, git and the `claude` CLI. The repository is
-private: if `arise-harness/` is empty and fetching it fails, the person needs
-access to it.
+Needs Linux, an NVIDIA GPU, uv, git and the `claude` CLI.
 
 There is one setup script per benchmark under `setup/`. Each installs that
 simulator and the harness into `envs/<benchmark>`:
