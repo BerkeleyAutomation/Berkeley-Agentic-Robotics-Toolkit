@@ -112,8 +112,6 @@ On *MimicGen Coffee*, the initial policy jams the pod and cannot close the lid (
 
 **VABAR**: six manipulation task classes (tool sorting, tool hanging, gear meshing, syringe packing, cable insertion, cable routing), each at two levels with 30 seeded instances. It runs on RoboSimStudio, and every task ships a scripted solution and reference policy graphs.
 
-[Code](https://github.com/BerkeleyAutomation/VABAR) · [Website](https://berkeleyautomation.github.io/vabar-website/)
-
 <p align="center">
   <a href="https://berkeleyautomation.github.io/vabar-website/"><img src="media/vabar_task_classes.jpg" alt="The six VABAR task classes: tool sorting, tool hanging, gear meshing, syringe packing, cable insertion and cable routing" width="75%"></a>
 </p>
