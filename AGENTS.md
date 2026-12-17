@@ -1,6 +1,6 @@
 # For the agent working in this repository
 
-This repository is BART, a Berkeley Agentic Robotics Toolkit: one checkout of
+This repository is BART, the Berkeley Agentic Robotics Toolkit: one checkout of
 seven robotics projects. Each folder is a git submodule: an independent project
 with its own README, its own Python environment and, for some, its own agent
 instructions. Your job here is to help a person use them: explain what each one
