@@ -1,13 +1,19 @@
-# BART: A Berkeley Agentic Robotics Toolkit
+# BART: Berkeley Agentic Robotics Toolkit
+
+![Status: Beta](https://img.shields.io/badge/status-beta-orange) ![Under construction](https://img.shields.io/badge/%F0%9F%9A%A7-under%20construction-yellow)
+
+> **Beta version, under construction.** Modules, docs and interfaces may change.
 
 <p align="center">
-  <img src="media/IMG_7942.PNG" alt="BART, a Berkeley Agentic Robotics Toolkit, in six panels: RoboSimStudio rebuilds a real demonstration in physics simulation; Graph-as-Policy writes a task as a graph of skills and runs it on a robot; ARISE raises success from 24.7% to 95.0% over 36 policy versions; Agentic Data Curation turns mixed demonstrations into one consistent strategy; Agentic Gripper Design builds a task-specific gripper; VABAR shows its six task classes" width="100%">
+  <img src="media/IMG_7942.PNG" alt="BART, the Berkeley Agentic Robotics Toolkit, in six panels: RoboSimStudio rebuilds a real demonstration in physics simulation; Graph-as-Policy writes a task as a graph of skills and runs it on a robot; ARISE raises success from 24.7% to 95.0% over 36 policy versions; Agentic Data Curation turns mixed demonstrations into one consistent strategy; Agentic Gripper Design builds a task-specific gripper; VABAR shows its six task classes" width="100%">
 </p>
+
+BART is a collection of open tools for **agentic robotics**: coding agents that build simulations, write robot policies, improve them from feedback, curate training data and design hardware. Give your agent a goal, and it picks the module that fits and sets it up. BART is developed by [Berkeley AUTOLab](https://autolab.berkeley.edu/) and collaborators.
 
 ## Requirements 
 - Python 3.11+
-- OS: Linux (x86-64, aarch64), Windows (x86-64), or macOS (CPU only)
-- GPU: NVIDIA GPU (Turing or newer), driver R580 or newer (CUDA 13). No local CUDA Toolkit installation required. macOS runs on CPU.
+- OS: Linux (x86-64, aarch64)
+- GPU: NVIDIA GPU (Turing or newer), driver R580 or newer (CUDA 13). No local CUDA Toolkit installation required.
 
 
 ## Getting started
@@ -47,6 +53,8 @@ The agent follows [`AGENTS.md`](AGENTS.md) and the [setup guide](docs/setup.md).
   - [Hardware design](#hardware-design)
   - [Benchmarking](#benchmarking)
 - [Citation](#citation)
+- [Contributors](#contributors)
+- [Sponsors](#sponsors)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -62,16 +70,15 @@ The agent follows [`AGENTS.md`](AGENTS.md) and the [setup guide](docs/setup.md).
 | [Data curation](#data-curation) | [Agentic Data Curation](https://github.com/XinyueZhuXY/agentic-data-curation) | A prompt and a task's initial privileged code | Curated data and a policy trained on it |
 | [Hardware design](#hardware-design) | [Agentic Gripper Design](https://agentic-design.github.io/) | A task description, models of the objects and environment, and success criteria | A gripper mechanism and the control code that operates it |
 | [Benchmarking](#benchmarking) | [VABAR](https://github.com/BerkeleyAutomation/VABAR) | A task, and a policy or graph to run on it | Success rates on six benchmark task classes |
+| Code generation 🚧 *ongoing* | GaP1.5 (repo: *coming soon*) | A prompt | A robot policy, as a graph of skills |
+| Self-improvement 🚧 *ongoing* | [RPG](https://rpg-robot.github.io) (repo: *coming soon*) | An offline robot-manipulation dataset | A skill library and system prompt, refined through simulation practice |
+| World action model 🚧 *ongoing* | [Agentic WAM (AW-0)](https://github.com/ZhuoyangLiu2005/agentic-wam) | Camera images, robot joint state and an instruction | Robot actions, denoised together with code and future video |
+
+🚧 *Ongoing* projects are not set up by this toolkit yet: they have no folder here.
 
 ### Real-to-sim
 
 **[RoboSimStudio](https://robosimstudio.github.io/)** rebuilds a real manipulation task in simulation from a video.
-
-<p align="center">
-  <a href="media/robosimstudio_real_to_sim_wipe_the_bar.mp4"><img src="media/robosimstudio_real_to_sim_wipe_the_bar.gif" alt="A real robot wiping a bar with a sponge; the picture wipes across to the simulation of the same scene, then to a multiphysics view with force arrows and a pressure heat map on the sponge" width="75%"></a>
-</p>
-
-From the [input video](media/robosimstudio_input_wipe_the_bar.mp4) of two robot arms wiping a bar with a sponge, to the simulation rebuilt from it, to its multiphysics view: rigid grippers, a soft sponge, and the contact force and pressure between them. Cut from the [RoboSimStudio](https://robosimstudio.github.io/) teaser.
 
 <p align="center">
   <img src="media/real2sim2real_720.gif" alt="Card stacking from a human demonstration, to simulation, to two robot arms on the real workcell" width="75%">
@@ -160,6 +167,9 @@ If you use a component, please cite its paper. open-robot-skills and ARISE Harne
 | Agentic Data Curation | [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252) |
 | VABAR | [VABAR: A Variational Automation Benchmark for Agentic Robotics](https://berkeleyautomation.github.io/vabar-website/), under review |
 | Agentic Gripper Design | [AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing](https://agentic-design.github.io/), preprint |
+| GaP1.5 | 🚧 Ongoing; paper to be announced |
+| RPG | [Reconstruct, Practice, Go Real: Guided Self-Improvement for Embodied Agents](https://arxiv.org/abs/2610.02204), 🚧 ongoing |
+| Agentic WAM (AW-0) | [Agentic World Action Models](https://arxiv.org/abs/2610.30136), 🚧 ongoing |
 
 <details>
 <summary>BibTeX</summary>
@@ -228,9 +238,104 @@ If you use a component, please cite its paper. open-robot-skills and ARISE Harne
   note   = {Preprint},
   url    = {https://agentic-design.github.io/}
 }
+
+@misc{wang2026rpg,
+  title         = {Reconstruct, Practice, Go Real: Guided Self-Improvement for Embodied Agents},
+  author        = {Yen-Jen Wang and Haozhe Jiang and Shuying Deng and Haoru Xue and Weirui Ye and Rocky Duan and Nika Haghtalab and S. Shankar Sastry and Pieter Abbeel and Haozhi Qi},
+  year          = {2026},
+  eprint        = {2610.02204},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  url           = {https://arxiv.org/abs/2610.02204},
+}
+
+@misc{liu2026agenticworldactionmodels,
+  title         = {Agentic World Action Models},
+  author        = {Zhuoyang Liu and Dantong Niu and Botong Zhang and Boning Shao and Jing Wang and Ruijie Zheng and Yuvan Sharma and Runyu Lu and Jiaming Liu and Renrui Zhang and Roei Herzig and Yutong Bai and Ken Goldberg and Danfei Xu and Yuke Zhu and Guanzhi Wang and Linxi "Jim" Fan and Trevor Darrell},
+  year          = {2026},
+  eprint        = {2610.30136},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  url           = {https://arxiv.org/abs/2610.30136},
+}
 ```
 
 </details>
+
+## Contributors
+
+The Berkeley authors of the papers and ongoing projects in BART. Each paper's full author list is under [Citation](#citation).
+
+<p align="center">
+  <a href="https://keplerc.github.io"><img src="media/contributors/kaiyuan-chen.webp" width="52" alt="Kaiyuan Chen" title="Kaiyuan Chen"></a>
+  <a href="https://ehehee.github.io/"><img src="media/contributors/shuangyu-xie.webp" width="52" alt="Shuangyu Xie" title="Shuangyu Xie"></a>
+  <a href="https://uksangyoo.github.io/"><img src="media/contributors/uksang-yoo.webp" width="52" alt="Uksang Yoo" title="Uksang Yoo"></a>
+  <a href="https://yolandaxzhu.com/"><img src="media/contributors/xinyue-zhu.webp" width="52" alt="Xinyue Zhu" title="Xinyue Zhu"></a>
+  <a href="https://alvinzhu.org/"><img src="media/contributors/alvin-zhu.webp" width="52" alt="Alvin Zhu" title="Alvin Zhu"></a>
+  <img src="media/contributors/jaimyn-drake.webp" width="52" alt="Jaimyn Drake" title="Jaimyn Drake">
+  <a href="https://uynitsuj.github.io"><img src="media/contributors/justin-yu.webp" width="52" alt="Justin Yu" title="Justin Yu"></a>
+  <a href="https://max-fu.github.io"><img src="media/contributors/letian-fu.webp" width="52" alt="Letian Fu" title="Letian Fu"></a>
+  <a href="https://ocf.berkeley.edu/~cael"><img src="media/contributors/cael-magner.webp" width="52" alt="Cael Magner" title="Cael Magner"></a>
+  <a href="https://github.com/akourakin"><img src="media/contributors/anton-kourakin.webp" width="52" alt="Anton Kourakin" title="Anton Kourakin"></a>
+  <a href="https://github.com/meadowshn"><img src="media/contributors/meadow-shen.webp" width="52" alt="Meadow Shen" title="Meadow Shen"></a>
+  <a href="https://daehwakim.com/"><img src="media/contributors/daehwa-kim.webp" width="52" alt="Daehwa Kim" title="Daehwa Kim"></a>
+  <a href="https://haoruxue.github.io/"><img src="media/contributors/haoru-xue.webp" width="52" alt="Haoru Xue" title="Haoru Xue"></a>
+  <a href="https://yenjen.me/"><img src="media/contributors/yen-jen-wang.webp" width="52" alt="Yen-Jen Wang" title="Yen-Jen Wang"></a>
+  <br>
+  <a href="https://astro-eric.github.io/"><img src="media/contributors/haozhe-jiang.webp" width="52" alt="Haozhe Jiang" title="Haozhe Jiang"></a>
+  <a href="https://shuyingdeng.github.io/"><img src="media/contributors/shuying-deng.webp" width="52" alt="Shuying Deng" title="Shuying Deng"></a>
+  <a href="https://zhuoyang-liu.github.io/"><img src="media/contributors/zhuoyang-liu.webp" width="52" alt="Zhuoyang Liu" title="Zhuoyang Liu"></a>
+  <a href="https://dantong88.github.io/"><img src="media/contributors/dantong-niu.webp" width="52" alt="Dantong Niu" title="Dantong Niu"></a>
+  <a href="https://boning-shao.github.io/"><img src="media/contributors/boning-shao.webp" width="52" alt="Boning Shao" title="Boning Shao"></a>
+  <a href="https://roeiherz.github.io/"><img src="media/contributors/roei-herzig.webp" width="52" alt="Roei Herzig" title="Roei Herzig"></a>
+  <a href="https://yutongbai.com/"><img src="media/contributors/yutong-bai.webp" width="52" alt="Yutong Bai" title="Yutong Bai"></a>
+  <a href="https://people.eecs.berkeley.edu/~nika/"><img src="media/contributors/nika-haghtalab.webp" width="52" alt="Nika Haghtalab" title="Nika Haghtalab"></a>
+  <a href="https://haozhi.io/"><img src="media/contributors/haozhi-qi.webp" width="52" alt="Haozhi Qi" title="Haozhi Qi"></a>
+  <a href="https://people.eecs.berkeley.edu/~sastry/"><img src="media/contributors/s-shankar-sastry.webp" width="52" alt="S. Shankar Sastry" title="S. Shankar Sastry"></a>
+  <a href="https://people.eecs.berkeley.edu/~pabbeel/"><img src="media/contributors/pieter-abbeel.webp" width="52" alt="Pieter Abbeel" title="Pieter Abbeel"></a>
+  <a href="https://people.eecs.berkeley.edu/~trevor/"><img src="media/contributors/trevor-darrell.webp" width="52" alt="Trevor Darrell" title="Trevor Darrell"></a>
+  <a href="https://goldberg.berkeley.edu/"><img src="media/contributors/ken-goldberg.webp" width="52" alt="Ken Goldberg" title="Ken Goldberg"></a>
+</p>
+
+Thanks to our collaborators at NVIDIA, Bosch, Amazon FAR, MIT and the University of Pennsylvania.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/botong-zhang/"><img src="media/contributors/botong-zhang.webp" width="52" alt="Botong Zhang" title="Botong Zhang"></a>
+  <a href="https://zrrskywalker.github.io/"><img src="media/contributors/renrui-zhang.webp" width="52" alt="Renrui Zhang" title="Renrui Zhang"></a>
+  <a href="https://yewr.github.io/"><img src="media/contributors/weirui-ye.webp" width="52" alt="Weirui Ye" title="Weirui Ye"></a>
+  <a href="https://guanzhi.me/"><img src="media/contributors/guanzhi-wang.webp" width="52" alt="Guanzhi Wang" title="Guanzhi Wang"></a>
+  <a href="https://faculty.cc.gatech.edu/~danfei/"><img src="media/contributors/danfei-xu.webp" width="52" alt="Danfei Xu" title="Danfei Xu"></a>
+  <a href="http://mmacklin.com"><img src="media/contributors/miles-macklin.webp" width="52" alt="Miles Macklin" title="Miles Macklin"></a>
+  <a href="https://github.com/erwincoumans"><img src="media/contributors/erwin-coumans.webp" width="52" alt="Erwin Coumans" title="Erwin Coumans"></a>
+  <a href="https://eric-heiden.com"><img src="media/contributors/eric-heiden.webp" width="52" alt="Eric Heiden" title="Eric Heiden"></a>
+  <a href="https://adithyamurali.com"><img src="media/contributors/adithyavairavan-murali.webp" width="52" alt="Adithyavairavan Murali" title="Adithyavairavan Murali"></a>
+  <a href="https://balakumar-s.github.io"><img src="media/contributors/balakumar-sundaralingam.webp" width="52" alt="Balakumar Sundaralingam" title="Balakumar Sundaralingam"></a>
+  <a href="https://alexmillane.github.io"><img src="media/contributors/alexander-millane.webp" width="52" alt="Alexander Millane" title="Alexander Millane"></a>
+  <a href="https://tuurstuyck.github.io"><img src="media/contributors/tuur-stuyck.webp" width="52" alt="Tuur Stuyck" title="Tuur Stuyck"></a>
+  <br>
+  <a href="https://ruijiezheng.com/"><img src="media/contributors/ruijie-zheng.webp" width="52" alt="Ruijie Zheng" title="Ruijie Zheng"></a>
+  <a href="https://yuvansharma.github.io/"><img src="media/contributors/yuvan-sharma.webp" width="52" alt="Yuvan Sharma" title="Yuvan Sharma"></a>
+  <a href="https://runyulu.com/"><img src="media/contributors/runyu-lu.webp" width="52" alt="Runyu Lu" title="Runyu Lu"></a>
+  <a href="https://liujiaming1996.github.io/"><img src="media/contributors/jiaming-liu.webp" width="52" alt="Jiaming Liu" title="Jiaming Liu"></a>
+  <a href="https://jonfranc.com"><img src="media/contributors/jonathan-francis.webp" width="52" alt="Jonathan Francis" title="Jonathan Francis"></a>
+  <a href="https://pschaldenbrand.github.io"><img src="media/contributors/peter-schaldenbrand.webp" width="52" alt="Peter Schaldenbrand" title="Peter Schaldenbrand"></a>
+  <a href="https://myunusseker.github.io"><img src="media/contributors/muhammet-yunus-seker.webp" width="52" alt="Muhammet Yunus Seker" title="Muhammet Yunus Seker"></a>
+  <a href="https://ruwantw.github.io"><img src="media/contributors/ruwan-wickramarachchi.webp" width="52" alt="Ruwan Wickramarachchi" title="Ruwan Wickramarachchi"></a>
+  <a href="http://rockyduan.com/"><img src="media/contributors/rocky-duan.webp" width="52" alt="Rocky Duan" title="Rocky Duan"></a>
+  <a href="https://yukezhu.me/"><img src="media/contributors/yuke-zhu.webp" width="52" alt="Yuke Zhu" title="Yuke Zhu"></a>
+  <a href="https://jimfan.me/"><img src="media/contributors/linxi-fan.webp" width="52" alt="Linxi (Jim) Fan" title="Linxi (Jim) Fan"></a>
+  <a href="https://developer.nvidia.com/blog/author/spencerh"><img src="media/contributors/spencer-huang.webp" width="52" alt="Spencer Huang" title="Spencer Huang"></a>
+</p>
+
+Want your photo, name or link changed or removed? Open an issue or a pull request.
+
+## Sponsors
+
+<p align="center">
+  <img src="media/sponsors/nvidia.png" alt="NVIDIA" height="150" align="middle">
+  <img src="media/sponsors/bosch.png" alt="Bosch" height="60" align="middle">
+  <img src="media/sponsors/siemens.png" alt="Siemens" height="60" align="middle">
+</p>
 
 ## Contributing
 
