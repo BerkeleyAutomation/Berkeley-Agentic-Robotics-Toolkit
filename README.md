@@ -4,6 +4,12 @@
   <img src="media/IMG_7942.PNG" alt="BART, a Berkeley Agentic Robotics Toolkit, in six panels: RoboSimStudio rebuilds a real demonstration in physics simulation; Graph-as-Policy writes a task as a graph of skills and runs it on a robot; ARISE raises success from 24.7% to 95.0% over 36 policy versions; Agentic Data Curation turns mixed demonstrations into one consistent strategy; Agentic Gripper Design builds a task-specific gripper; VABAR shows its six task classes" width="100%">
 </p>
 
+## Requirements 
+- Python 3.11+
+- OS: Linux (x86-64, aarch64), Windows (x86-64), or macOS (CPU only)
+- GPU: NVIDIA GPU (Turing or newer), driver R580 or newer (CUDA 13). No local CUDA Toolkit installation required. macOS runs on CPU.
+
+
 ## Getting started
 
 Paste this into a coding agent such as [Claude Code](https://claude.com/claude-code) or Codex. Keep the one goal that is yours:
