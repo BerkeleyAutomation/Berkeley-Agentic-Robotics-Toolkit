@@ -119,7 +119,7 @@ matters: it is the source, and it changes.
 | RoboSimStudio | https://robosimstudio.github.io/ | https://arxiv.org/abs/2610.18835 |
 | Graph-as-Policy | https://graph-robots.github.io/gap/ | https://arxiv.org/abs/2607.05369 |
 | agentic-self-learning | https://graph-robots.github.io/agentic-self-learning/ | https://arxiv.org/abs/2611.09030 |
-| Agentic Data Curation | https://xinyuezhu.com/agentic-data-curation/ | https://arxiv.org/abs/2612.06252 |
+| Agentic Data Curation | https://yolandaxzhu.com/agentic-data-curation/ | https://arxiv.org/abs/2612.06252 |
 | VABAR | https://berkeleyautomation.github.io/vabar-website/ | Under review; see its README's citation |
 | Agentic Gripper Design | https://agentic-design.github.io/ | Preprint; linked from its page |
 

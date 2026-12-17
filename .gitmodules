@@ -8,11 +8,11 @@
 	branch = main
 [submodule "agentic-data-curation"]
 	path = agentic-data-curation
-	url = https://github.com/XinyueZhuXY/agentic-data-curation.git
+	url = https://github.com/YolandaXZhu/agentic-data-curation.git
 	branch = main
 [submodule "arise-harness"]
 	path = arise-harness
-	url = https://github.com/XinyueZhuXY/ARISE-harness.git
+	url = https://github.com/YolandaXZhu/ARISE-harness.git
 	branch = main
 [submodule "agentic-self-learning"]
 	path = agentic-self-learning

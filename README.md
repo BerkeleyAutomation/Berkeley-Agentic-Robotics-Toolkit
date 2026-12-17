@@ -68,9 +68,9 @@ The agent follows [`AGENTS.md`](AGENTS.md) and the [setup guide](docs/setup.md).
 | | GaP1.5 *ongoing* (repo: *coming soon*) | A prompt | A robot policy, as a graph of skills |
 | | [Agentic WAM (AW-0)](https://github.com/ZhuoyangLiu2005/agentic-wam) *ongoing* | Camera images, robot joint state and an instruction | Robot actions, denoised together with code and future video |
 | [Self-improvement](#self-improvement) | [agentic-self-learning](https://github.com/graph-robots/agentic-self-learning) | A RoboSimStudio task and an instruction | A policy graph, improved from simulation feedback |
-| | [ARISE Harness](https://github.com/XinyueZhuXY/ARISE-harness) | A prompt | A vision-based code program for a simulated task, checked on held-out scenes |
+| | [ARISE Harness](https://github.com/YolandaXZhu/ARISE-harness) | A prompt | A vision-based code program for a simulated task, checked on held-out scenes |
 | | [RPG](https://rpg-robot.github.io) *ongoing* (repo: *coming soon*) | An offline robot-manipulation dataset | A skill library and system prompt, refined through simulation practice |
-| [Data curation](#data-curation) | [Agentic Data Curation](https://github.com/XinyueZhuXY/agentic-data-curation) | A prompt and a task's initial privileged code | Curated data and a policy trained on it |
+| [Data curation](#data-curation) | [Agentic Data Curation](https://github.com/YolandaXZhu/agentic-data-curation) | A prompt and a task's initial privileged code | Curated data and a policy trained on it |
 | [Hardware design](#hardware-design) | [Agentic Gripper Design](https://agentic-design.github.io/) | A task description, models of the objects and environment, and success criteria | A gripper mechanism and the control code that operates it |
 | [Benchmarking](#benchmarking) | [VABAR](https://github.com/BerkeleyAutomation/VABAR) | A task, and a policy or graph to run on it | Success rates on six benchmark task classes |
 
@@ -117,7 +117,7 @@ Each grey box is a stage with its main steps; green routes are the normal flow, 
 
 Held-out success (top) and stage reward (bottom) over self-learning iterations, on four MimicGen and three VABAR tasks. Purple then red is a curriculum that starts from privileged state and switches to perception at the dotted line; blue is perception only. Figure 10 of the [paper](https://arxiv.org/abs/2611.09030).
 
-**[ARISE Harness](https://github.com/XinyueZhuXY/ARISE-harness)** is an effective harness for improving robot programs, in which a coding agent writes a vision-based code program for a simulated robot task and refines it until it succeeds at a high success rate on held-out scenes.
+**[ARISE Harness](https://github.com/YolandaXZhu/ARISE-harness)** is an effective harness for improving robot programs, in which a coding agent writes a vision-based code program for a simulated robot task and refines it until it succeeds at a high success rate on held-out scenes.
 
 <p align="center">
   <a href="media/arise_harness_practice.mp4"><img src="media/arise_harness_practice.gif" alt="A robot arm repeatedly practising placing a square nut on a peg, next to a success-rate curve rising to 100%" width="75%"></a>
@@ -127,7 +127,7 @@ The robot practises *MimicGen Square* again and again until it succeeds reliably
 
 ### Data curation
 
-**[Agentic Data Curation](https://xinyuezhu.com/agentic-data-curation/)** is a fully autonomous pipeline in which a coding agent writes privileged code for the task, collects demonstrations and trains a policy, then refines the code, the data and the training recipe to maximize policy success.
+**[Agentic Data Curation](https://yolandaxzhu.com/agentic-data-curation/)** is a fully autonomous pipeline in which a coding agent writes privileged code for the task, collects demonstrations and trains a policy, then refines the code, the data and the training recipe to maximize policy success.
 
 <p align="center">
   <a href="media/agentic_data_curation_output_coffee.mp4"><img src="media/agentic_data_curation_output_coffee.gif" alt="MimicGen Coffee policy before and after Agentic Data Curation" width="75%"></a>
@@ -270,7 +270,7 @@ The Berkeley authors of the papers and ongoing projects in BART. Each paper's fu
   <a href="https://keplerc.github.io"><img src="media/contributors/kaiyuan-chen.webp" width="52" alt="Kaiyuan Chen" title="Kaiyuan Chen"></a>
   <a href="https://ehehee.github.io/"><img src="media/contributors/shuangyu-xie.webp" width="52" alt="Shuangyu Xie" title="Shuangyu Xie"></a>
   <a href="https://uksangyoo.github.io/"><img src="media/contributors/uksang-yoo.webp" width="52" alt="Uksang Yoo" title="Uksang Yoo"></a>
-  <a href="https://yolandaxzhu.com/"><img src="media/contributors/xinyue-zhu.webp" width="52" alt="Xinyue Zhu" title="Xinyue Zhu"></a>
+  <a href="https://yolandaxzhu.com/"><img src="media/contributors/xinyue-zhu.webp" width="52" alt="Yolanda X. Zhu" title="Yolanda X. Zhu"></a>
   <a href="https://alvinzhu.org/"><img src="media/contributors/alvin-zhu.webp" width="52" alt="Alvin Zhu" title="Alvin Zhu"></a>
   <img src="media/contributors/jaimyn-drake.webp" width="52" alt="Jaimyn Drake" title="Jaimyn Drake">
   <a href="https://uynitsuj.github.io"><img src="media/contributors/justin-yu.webp" width="52" alt="Justin Yu" title="Justin Yu"></a>
