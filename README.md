@@ -65,14 +65,14 @@ The agent follows [`AGENTS.md`](AGENTS.md) and the [setup guide](docs/setup.md).
 | [Real-to-sim](#real-to-sim) | [RoboSimStudio](https://github.com/robosimstudio/robosimstudio) | A video and a prompt | A physics simulation of the task |
 | [Code generation](#code-generation) | [Graph-as-Policy](https://github.com/graph-robots/graph-as-policy) | A prompt | A robot policy, as a graph of skills |
 | | [open-robot-skills](https://github.com/graph-robots/open-robot-skills) | Nothing; Graph-as-Policy reads it | The skills and tools that policy graphs are built from |
+| | GaP1.5 🚧 *ongoing* (repo: *coming soon*) | A prompt | A robot policy, as a graph of skills |
+| | [Agentic WAM (AW-0)](https://github.com/ZhuoyangLiu2005/agentic-wam) 🚧 *ongoing* | Camera images, robot joint state and an instruction | Robot actions, denoised together with code and future video |
 | [Self-improvement](#self-improvement) | [agentic-self-learning](https://github.com/graph-robots/agentic-self-learning) | A RoboSimStudio task and an instruction | A policy graph, improved from simulation feedback |
 | | [ARISE Harness](https://github.com/XinyueZhuXY/ARISE-harness) | A prompt | A vision-based code program for a simulated task, checked on held-out scenes |
+| | [RPG](https://rpg-robot.github.io) 🚧 *ongoing* (repo: *coming soon*) | An offline robot-manipulation dataset | A skill library and system prompt, refined through simulation practice |
 | [Data curation](#data-curation) | [Agentic Data Curation](https://github.com/XinyueZhuXY/agentic-data-curation) | A prompt and a task's initial privileged code | Curated data and a policy trained on it |
 | [Hardware design](#hardware-design) | [Agentic Gripper Design](https://agentic-design.github.io/) | A task description, models of the objects and environment, and success criteria | A gripper mechanism and the control code that operates it |
 | [Benchmarking](#benchmarking) | [VABAR](https://github.com/BerkeleyAutomation/VABAR) | A task, and a policy or graph to run on it | Success rates on six benchmark task classes |
-| Code generation 🚧 *ongoing* | GaP1.5 (repo: *coming soon*) | A prompt | A robot policy, as a graph of skills |
-| Self-improvement 🚧 *ongoing* | [RPG](https://rpg-robot.github.io) (repo: *coming soon*) | An offline robot-manipulation dataset | A skill library and system prompt, refined through simulation practice |
-| World action model 🚧 *ongoing* | [Agentic WAM (AW-0)](https://github.com/ZhuoyangLiu2005/agentic-wam) | Camera images, robot joint state and an instruction | Robot actions, denoised together with code and future video |
 
 🚧 *Ongoing* projects are not set up by this toolkit yet: they have no folder here.
 
