@@ -1,8 +1,34 @@
-# BART: Berkeley Agentic Robotics Toolkit
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="media/bart_logo_dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="media/bart_logo_light.svg">
+    <img alt="BART: Berkeley Agentic Robotics Toolkit" src="media/bart_logo_light.svg" width="480">
+  </picture>
+</p>
 
-![Status: Beta](https://img.shields.io/badge/status-beta-orange) ![Under construction](https://img.shields.io/badge/%F0%9F%9A%A7-under%20construction-yellow)
+<p align="center">
+  <img src="https://img.shields.io/badge/status-beta-orange" alt="Status: Beta">
+  <img src="https://img.shields.io/badge/%F0%9F%9A%A7-under%20construction-yellow" alt="Under construction">
+</p>
 
 > **Beta version, under construction.** Modules, docs and interfaces may change.
+
+<p align="center">
+  <a href="media/bart_splash_card_stacking.mp4"><img src="media/bart_splash_card_stacking.gif" alt="Two robot arms on a real workcell stacking playing cards one after another, with a running count of cards stacked" width="100%"></a>
+</p>
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="220"><b>96% success</b><br><sub>48/50 sequential stacks</sub></td>
+    <td align="center" width="220"><b>15 s cycle time</b><br><sub>240 cards/hour</sub></td>
+  </tr>
+</table>
+</div>
+
+<p align="center"><sub>Card stacking on a real two-arm workcell, 50 cards in a row (video at 20×).</sub></p>
+
+## Overview
 
 <p align="center">
   <img src="media/IMG_7942.PNG" alt="BART, the Berkeley Agentic Robotics Toolkit, in six panels: RoboSimStudio rebuilds a real demonstration in physics simulation; Graph-as-Policy writes a task as a graph of skills and runs it on a robot; ARISE raises success from 24.7% to 95.0% over 36 policy versions; Agentic Data Curation turns mixed demonstrations into one consistent strategy; Agentic Gripper Design builds a task-specific gripper; VABAR shows its six task classes" width="100%">
@@ -44,6 +70,7 @@ The agent follows [`AGENTS.md`](AGENTS.md) and the [setup guide](docs/setup.md).
 
 ## Table of contents
 
+- [Overview](#overview)
 - [Getting started](#getting-started)
 - [Features](#features)
   - [Real-to-sim](#real-to-sim)
@@ -83,15 +110,6 @@ The agent follows [`AGENTS.md`](AGENTS.md) and the [setup guide](docs/setup.md).
 <p align="center">
   <img src="media/real2sim2real_720.gif" alt="Card stacking from a human demonstration, to simulation, to two robot arms on the real workcell" width="75%">
 </p>
-
-<div align="center">
-<table>
-  <tr>
-    <td align="center" width="220"><b>96% success</b><br><sub>48/50 sequential stacks</sub></td>
-    <td align="center" width="220"><b>240 cards/hour</b><br><sub>15 s per card</sub></td>
-  </tr>
-</table>
-</div>
 
 Card stacking from a human demonstration (4×), to simulation (4×), to the real robot (5×).
 
