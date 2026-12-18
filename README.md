@@ -14,7 +14,7 @@
 > **Beta version, under construction.** Modules, docs and interfaces may change.
 
 <p align="center">
-  <a href="media/bart_splash_card_stacking.mp4"><img src="media/bart_splash_card_stacking.gif" alt="Two robot arms on a real workcell stacking playing cards one after another, with a running count of cards stacked" width="100%"></a>
+  <a href="media/bart_splash_card_stacking.mp4"><img src="media/bart_splash_card_stacking.webp" alt="Two robot arms on a real workcell stacking playing cards one after another, with a running count of cards stacked" width="100%"></a>
 </p>
 
 <div align="center">
