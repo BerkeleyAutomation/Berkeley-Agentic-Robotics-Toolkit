@@ -84,7 +84,10 @@ The agent follows [`AGENTS.md`](AGENTS.md) and the [setup guide](docs/setup.md).
   <img src="media/real2sim2real_720.gif" alt="Card stacking from a human demonstration, to simulation, to two robot arms on the real workcell" width="75%">
 </p>
 
-<h3 align="center">✅ 96% success (48/50 sequential stacks) &nbsp;·&nbsp; ⚡ 240 cards/hour (15 s per card)</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/success-96%25%20(48%2F50%20sequential%20stacks)-brightgreen?style=for-the-badge" alt="Success: 96% (48/50 sequential stacks)">
+  <img src="https://img.shields.io/badge/throughput-240%20cards%2Fhour%20(15%20s%20per%20card)-blue?style=for-the-badge" alt="Throughput: 240 cards/hour (15 s per card)">
+</p>
 
 Card stacking from a human demonstration (4×), to simulation (4×), to the real robot (5×).
 
