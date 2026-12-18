@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="media/bart_logo_dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="media/bart_logo_light.svg">
-    <img alt="BART: Berkeley Agentic Robotics Toolkit" src="media/bart_logo_light.svg" width="480">
+    <img alt="BART: Berkeley Agentic Robotics Toolkit" src="media/bart_logo_light.svg" width="340">
   </picture>
 </p>
 
@@ -14,7 +14,7 @@
 > **Beta version, under construction.** Modules, docs and interfaces may change.
 
 <p align="center">
-  <a href="media/bart_splash_card_stacking.mp4"><img src="media/bart_splash_card_stacking.webp" alt="Two robot arms on a real workcell stacking playing cards one after another, with a running count of cards stacked" width="100%"></a>
+  <a href="media/bart_splash_card_stacking.mp4"><img src="media/bart_splash_card_stacking.webp" alt="Two robot arms on a real workcell stacking playing cards one after another, with a running count of cards stacked" width="70%"></a>
 </p>
 
 <div align="center">
