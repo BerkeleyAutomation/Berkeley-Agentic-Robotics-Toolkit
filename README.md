@@ -84,6 +84,15 @@ The agent follows [`AGENTS.md`](AGENTS.md) and the [setup guide](docs/setup.md).
   <img src="media/real2sim2real_720.gif" alt="Card stacking from a human demonstration, to simulation, to two robot arms on the real workcell" width="75%">
 </p>
 
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="220"><b>96% success</b><br><sub>48/50 sequential stacks</sub></td>
+    <td align="center" width="220"><b>240 cards/hour</b><br><sub>15 s per card</sub></td>
+  </tr>
+</table>
+</div>
+
 Card stacking from a human demonstration (4×), to simulation (4×), to the real robot (5×).
 
 ### Code generation
