@@ -11,8 +11,6 @@
   <img src="https://img.shields.io/badge/%F0%9F%9A%A7-under%20construction-yellow" alt="Under construction">
 </p>
 
-> **Beta version, under construction.** Modules, docs and interfaces may change.
-
 <p align="center">
   <a href="media/bart_splash_card_stacking.mp4"><img src="media/bart_splash_card_stacking.webp" alt="Two robot arms on a real workcell stacking playing cards one after another, with a running count of cards stacked" width="70%"></a>
 </p>
@@ -27,6 +25,8 @@
 </div>
 
 <p align="center"><sub>Card stacking on a real two-arm workcell, 50 cards in a row (video at 20×).</sub></p>
+
+> **Beta version, under construction.** Modules, docs and interfaces may change.
 
 ## Overview
 
